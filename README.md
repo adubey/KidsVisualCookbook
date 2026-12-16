@@ -2,6 +2,8 @@
 
 Picture recipes for preschoolers and grown-ups to cook together. Follow the pictures to find each ingredient, measure it and see where it goes. The heat symbol marks the grown-up’s turn.
 
+**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
+
 ## Buttermilk pancakes
 
 **[Open the printable pancake recipe (PDF)](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf)** · One US Letter page · Print in portrait at 100%.
@@ -20,6 +22,29 @@ Picture recipes for preschoolers and grown-ups to cook together. Follow the pict
 2. Pour in the measured pancake mix from the red-handled jug.
 3. Stir gently until there are no dry patches. A few lumps are fine.
 4. **Grown-up only.** Heat a nonstick griddle to 375°F. Pour just under ¼ cup of batter per pancake. Flip when bubbles pop and the edges set. Cook until golden and cooked through. Let cool before serving.
+
+## English muffin pizzas
+
+**[Open the printable pizza recipe (PDF)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)** · One US Letter page · Print in portrait at 100%.
+
+[![One English muffin splits into two halves. A spoon spreads sauce, a scoop sprinkles cheese, and a grown-up bakes both pizzas.](recipes/english-muffin-pizzas/preview.jpg)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
+
+### Ingredients
+
+Makes two mini pizzas.
+
+- 1 English muffin, preferably pre-split
+- 2 tablespoons pizza sauce
+- ¼ cup shredded mozzarella
+
+### Steps
+
+**Grown-up only.** Preheat the oven to 400°F.
+
+1. Pull the English muffin apart. Put both halves cut side up on a baking sheet.
+2. Spread 1 tablespoon of pizza sauce on each half with the back of the spoon.
+3. Sprinkle the shredded mozzarella evenly over both halves.
+4. **Grown-up only.** Bake on the middle rack for 8–10 minutes, until the cheese melts and the edges are golden. Let the pizzas cool, then cut them into small pieces before serving.
 
 ## Making more picture recipes
 
