@@ -2,7 +2,7 @@
 
 Picture recipes for preschoolers and grown-ups to cook together. Follow the pictures to find each ingredient, measure it and see where it goes. The heat symbol marks the grown-up’s turn.
 
-**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
+**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf)
 
 ## Buttermilk pancakes
 
@@ -45,6 +45,28 @@ Makes two mini pizzas.
 2. Spread 1 tablespoon of pizza sauce on each half with the back of the spoon.
 3. Sprinkle the shredded mozzarella evenly over both halves.
 4. **Grown-up only.** Bake on the middle rack for 8–10 minutes, until the cheese melts and the edges are golden. Let the pizzas cool, then cut them into small pieces before serving.
+
+## Crunchy bean tacos
+
+**[Open the printable taco recipe (PDF)](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf)** · One US Letter page · Print in portrait at 100%.
+
+[![Two empty taco shells, two quarter-cup scoops of refried beans, a quarter-cup scoop of shredded cheddar, and two tablespoons of pico de gallo. Four illustrated steps show warming the shells and beans with a grown-up, then adding beans, cheese and pico.](recipes/crunchy-bean-tacos/preview.jpg)](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf)
+
+### Ingredients
+
+Makes two tacos.
+
+- 2 hard taco shells
+- ½ cup Trader Joe’s fat-free refried beans
+- ¼ cup shredded cheddar
+- 2 tablespoons mild pico de gallo
+
+### Steps
+
+1. **Grown-up only.** Warm the shells as directed on the box. Open the can of beans and warm ½ cup separately in a microwave-safe bowl, stirring as they warm. Let both cool before filling.
+2. Add ¼ cup refried beans to each shell.
+3. Divide the shredded cheddar between the two tacos.
+4. Add 1 tablespoon of pico de gallo to each taco. Check the temperature before serving.
 
 ## Making more picture recipes
 
