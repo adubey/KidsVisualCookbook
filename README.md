@@ -27,7 +27,7 @@ Picture recipes for preschoolers and grown-ups to cook together. Follow the pict
 
 **[Open the printable pizza recipe (PDF)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)** · One US Letter page · Print in portrait at 100%.
 
-[![A wooden knife points along a dashed arrow through the muffin’s seam. Spread sauce and sprinkle cheese on both halves, then have a grown-up bake the pizzas.](recipes/english-muffin-pizzas/preview.jpg)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
+[![A wooden knife meets the muffin’s seam at an angle. An arrow shows the two round halves. Spread sauce and sprinkle cheese on both halves, then have a grown-up bake the pizzas.](recipes/english-muffin-pizzas/preview.jpg)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
 
 ### Ingredients
 
