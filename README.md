@@ -27,7 +27,7 @@ Picture recipes for preschoolers and grown-ups to cook together. Follow the pict
 
 **[Open the printable pizza recipe (PDF)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)** · One US Letter page · Print in portrait at 100%.
 
-[![One English muffin splits into two halves. A spoon spreads sauce, a scoop sprinkles cheese, and a grown-up bakes both pizzas.](recipes/english-muffin-pizzas/preview.jpg)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
+[![A wooden knife cuts the muffin into two round halves. A spoon spreads sauce, a scoop sprinkles cheese, and a grown-up bakes both pizzas.](recipes/english-muffin-pizzas/preview.jpg)](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf)
 
 ### Ingredients
 
@@ -41,7 +41,7 @@ Makes two mini pizzas.
 
 **Grown-up only.** Preheat the oven to 400°F.
 
-1. Pull the English muffin apart. Put both halves cut side up on a baking sheet.
+1. With a grown-up, lay the English muffin flat on a cutting board. Use a blunt wooden knife to cut along the seam into two round halves. Put both halves cut side up on a baking sheet.
 2. Spread 1 tablespoon of pizza sauce on each half with the back of the spoon.
 3. Sprinkle the shredded mozzarella evenly over both halves.
 4. **Grown-up only.** Bake on the middle rack for 8–10 minutes, until the cheese melts and the edges are golden. Let the pizzas cool, then cut them into small pieces before serving.
