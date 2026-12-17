@@ -2,7 +2,7 @@
 
 Picture recipes for preschoolers and grown-ups to cook together. Follow the pictures to find each ingredient, measure it and see where it goes. The heat symbol marks the grown-up’s turn.
 
-**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf)
+**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf) · [No-bake oat bites](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf)
 
 ## Buttermilk pancakes
 
@@ -67,6 +67,29 @@ Makes two tacos.
 2. Add ¼ cup refried beans to each shell.
 3. Divide the shredded cheddar between the two tacos.
 4. Add 1 tablespoon of pico de gallo to each taco. Check the temperature before serving.
+
+## No-bake oat bites
+
+**[Open the printable oat bites recipe (PDF)](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf)** · One US Letter page · Print in portrait at 100%.
+
+[![A half-cup measure of old-fashioned oats, a quarter-cup measure of smooth peanut butter and two tablespoons of honey. Mix peanut butter and honey in a bowl, stir in the dry oats, scoop and press the mixture into small thin discs, then refrigerate for one hour.](recipes/no-bake-oat-bites/preview.jpg)](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf)
+
+### Ingredients
+
+Makes approximately 10 small bites.
+
+- ½ cup Quaker Old Fashioned rolled oats
+- ¼ cup smooth peanut butter
+- 2 tablespoons honey
+
+### Steps
+
+1. Stir the peanut butter and honey together in a mixing bowl.
+2. Add the dry oats directly; no soaking is needed. Stir to coat the oats.
+3. Drop tablespoonfuls onto a parchment-lined tray and press them into thin discs with the back of a spoon.
+4. Refrigerate for 1 hour. Keep leftovers refrigerated.
+
+**Grown-up:** Use only a smooth nut or seed butter the child already tolerates. Check the texture, serve in small, soft pieces, and supervise while eating.
 
 ## Making more picture recipes
 
