@@ -2,7 +2,7 @@
 
 Picture recipes for preschoolers and grown-ups to cook together. Follow the pictures to find each ingredient, measure it and see where it goes. The heat symbol marks the grown-up’s turn.
 
-**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf) · [No-bake oat bites](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf)
+**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf) · [No-bake oat bites](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf) · [Cheese quesadillas](recipes/cheese-quesadillas/Cheese-Quesadillas.pdf) · [French toast](recipes/french-toast/French-Toast.pdf)
 
 ## Buttermilk pancakes
 
@@ -90,6 +90,52 @@ Makes approximately 10 small bites.
 4. Refrigerate for 1 hour. Keep leftovers refrigerated.
 
 **Grown-up:** Use only a smooth nut or seed butter the child already tolerates. Check the texture, serve in small, soft pieces, and supervise while eating.
+
+## Cheese quesadillas
+
+**[Open the printable quesadilla recipe (PDF)](recipes/cheese-quesadillas/Cheese-Quesadillas.pdf)** · One US Letter page · Print in portrait at 100%.
+
+[![Two flour tortillas and one cup of shredded cheese shown as two half-cup measures; picture steps show sprinkling, folding, and grown-up cooking and cutting.](recipes/cheese-quesadillas/preview.jpg)](recipes/cheese-quesadillas/Cheese-Quesadillas.pdf)
+
+### Ingredients
+
+Makes 2 quesadillas.
+
+- 2 flour tortillas, 8 inches across
+- 1 cup shredded Cheddar or Monterey Jack cheese
+
+### Steps
+
+1. Put ½ cup of cheese on just one half of each tortilla.
+2. Fold the bare side of each tortilla over the cheese.
+3. **Grown-up only.** Cook one quesadilla at a time in a dry nonstick skillet over medium heat for about 2–3 minutes per side, until the tortillas are lightly golden and the cheese is melted.
+4. **Grown-up only.** Let both quesadillas cool. Cut each into wedges.
+
+## French toast
+
+**[Open the printable French toast recipe (PDF)](recipes/french-toast/French-Toast.pdf)** · Two US Letter pages · Print in portrait at 100%.
+
+[![Page 1 shows the measured ingredients for four slices of French toast.](recipes/french-toast/preview-1.jpg)](recipes/french-toast/French-Toast.pdf)
+[![Page 2 shows the mixing, dipping, grown-up cooking, and cooling steps.](recipes/french-toast/preview-2.jpg)](recipes/french-toast/French-Toast.pdf)
+
+### Ingredients
+
+Makes 4 slices.
+
+- 4 slices sandwich bread
+- 1 large egg
+- ¼ cup milk
+- ½ teaspoon ground cinnamon
+- 1 teaspoon vanilla extract
+- 1 teaspoon butter for the pan
+
+### Steps
+
+1. **Grown-up only.** Preheat a nonstick skillet on medium-low. Melt the butter and spread it over the pan.
+2. Crack the egg into a shallow dish. Add the milk, cinnamon and vanilla. Whisk until blended.
+3. Dip each slice in the egg mixture. Turn once to coat both sides. Let extra mixture drip back into the dish. Repeat for all 4 slices.
+4. **Grown-up only.** Cook in the hot skillet for about 2–3 minutes per side, flipping with a spatula, until golden and the egg is fully set.
+5. **Grown-up only.** Move the hot toast to a plate with a spatula. Let it cool until safe to eat, then serve.
 
 ## Making more picture recipes
 
