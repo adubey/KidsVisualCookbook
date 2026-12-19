@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="560" height="600" viewBox="0 0 560 600" role="img" aria-labelledby="oven-title oven-description">
+  <title id="oven-title">Teal oven</title>
+  <desc id="oven-description">An oven with two cream knobs, a round timer and an open drop-down door. A silver rack is visible inside.</desc>
+  <metadata>
+    <appliance xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <door idref="oven-open" state="open" viewBox="0 0 560 600"/>
+      <door idref="oven-closed" state="closed" viewBox="0 0 560 510"/>
+      <slot idref="oven-contents" clip="oven-opening" purpose="tray on the rack"/>
+      <tray idref="oven-tray" corners="149,303 411,303 439,341 121,341"/>
+      <slot idref="oven-food" purpose="food on the tray" back-row="311" front-row="330"/>
+    </appliance>
+  </metadata>
+
+  <defs>
+    <linearGradient id="oven-enamel" x1="10%" y1="0%" x2="78%" y2="100%">
+      <stop stop-color="#78ebd4"/><stop offset=".4" stop-color="#23c6bc"/>
+      <stop offset=".8" stop-color="#0ca2a4"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+    <linearGradient id="oven-mint" x1="18%" y1="0%" x2="80%" y2="100%">
+      <stop stop-color="#ffffdb"/><stop offset=".46" stop-color="#a1f6dc"/><stop offset="1" stop-color="#3fcabd"/>
+    </linearGradient>
+    <linearGradient id="oven-cream" x1="38%" y1="8%" x2="53%" y2="100%">
+      <stop stop-color="#fffef1"/><stop offset=".55" stop-color="#fff2ba"/><stop offset="1" stop-color="#edb966"/>
+    </linearGradient>
+    <linearGradient id="oven-steel" x1="5%" y1="0%" x2="70%" y2="100%">
+      <stop stop-color="#fffce7"/><stop offset=".55" stop-color="#b3d6e5"/><stop offset="1" stop-color="#6086a4"/>
+    </linearGradient>
+    <radialGradient id="oven-interior" cx="56%" cy="39%" r="65%">
+      <stop stop-color="#746375"/><stop offset=".6" stop-color="#48485e"/><stop offset="1" stop-color="#263449"/>
+    </radialGradient>
+    <linearGradient id="oven-glass" x1="15%" y1="0%" x2="68%" y2="98%">
+      <stop stop-color="#28465b"/><stop offset=".6" stop-color="#5784a1"/><stop offset="1" stop-color="#85b6c6"/>
+    </linearGradient>
+    <clipPath id="oven-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M95 196 Q95 174 119 174 L441 174 Q465 175 465 196
+               L466 406 Q466 429 442 429 H117 Q94 429 94 406Z"/>
+    </clipPath>
+
+    <g id="oven-knob" stroke="#213344" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#13546b" opacity=".42" stroke="none" d="M-30 8 C-27 51 39 48 37 3 Q34 -17 19 -21Z"/>
+      <path fill="none" stroke-width="5" d="M-41 1 l-6 1 M-36 -19 l-6 -3 M-21 -34 l-4 -6
+        M0 -39 v-6 M20 -34 l4 -6 M35 -20 l6 -4 M41 1 l6 1"/>
+      <path fill="url(#oven-cream)" stroke-width="6"
+        d="M-31 -1 C-31 -42 30 -43 31 -2 C34 39 -30 43 -31 -1Z"/>
+      <path fill="#fffdf1" stroke="none" d="M-23 4 Q-24 -23 -1 -24 Q-17 -19 -17 1 Q-19 9 -23 4Z"/>
+      <path fill="#bd792e" stroke="none" d="M-15 17 Q7 30 24 2 Q21 28 -7 25Z"/>
+      <path fill="none" stroke="#d43e31" stroke-width="8" d="M0 -5 V-21"/>
+    </g>
+    <g id="oven-grip" stroke="none">
+      <path fill="url(#oven-cream)" stroke="#213344" stroke-width="6.5"
+        d="M132 174 Q278 170 429 174 C450 175 450 203 429 204 Q276 208 131 204 C110 203 111 175 132 174Z"/>
+      <path fill="#fffef1" d="M133 180 Q216 177 338 180 L142 186 Q122 187 133 180Z"/>
+      <path stroke="#fffef1" stroke-width="5" stroke-linecap="round" d="M358 181 h13"/>
+    </g>
+  </defs>
+
+  <g id="oven-body" stroke="#213344" stroke-width="7.5" stroke-linejoin="round">
+    <path fill="#234759" stroke="none" opacity=".14"
+      d="M58 477 C66 453 516 448 544 474 C574 502 62 510 58 477Z"/>
+    <path fill="#44637a" d="M92 445 L153 442 L148 478 Q147 485 137 485 H108 Q96 485 96 477Z
+      M406 446 L467 445 L463 477 Q463 485 452 485 H422 Q412 485 411 477Z"/>
+    <path fill="url(#oven-enamel)" d="M63 92 Q62 69 76 57 L100 35 Q111 24 131 24
+      Q278 21 431 24 Q448 24 459 34 L484 59 Q497 71 497 92
+      L496 437 Q496 467 465 468 Q277 471 95 468 Q65 468 65 438Z"/>
+    <path fill="url(#oven-mint)" stroke="none"
+      d="M77 64 L104 38 Q114 28 132 28 Q284 25 431 28 Q448 28 456 37 L482 63
+      Q470 52 451 52 Q280 50 104 52 Q85 53 77 64Z"/>
+    <path fill="#0a6a7c" opacity=".55" stroke="none" d="M70 429 Q75 456 106 455 L454 451
+      Q481 451 482 427 L486 98 Q493 77 493 103 L492 437 Q491 464 466 464 Q275 467 96 464 Q70 464 70 429Z"/>
+    <path stroke="none" fill="#e7ffdb" d="M71 86 Q70 60 103 60 L204 59 Q162 62 108 66
+      Q80 69 78 93 V126 Q69 128 71 86Z M74 177 Q78 170 78 183 L74 292Z"/>
+    <path fill="none" stroke-width="5" d="M65 85 Q65 54 101 53 Q278 50 457 53 Q493 53 495 85"/>
+    <path fill="none" stroke-width="6" d="M64 151 Q281 155 497 151"/>
+  </g>
+
+  <g id="oven-controls">
+    <use xlink:href="#oven-knob" x="151" y="109"/>
+    <use xlink:href="#oven-knob" x="409" y="109"/>
+    <g stroke="#213344" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="url(#oven-steel)" stroke-width="5.5" d="M242 102 C242 53 318 51 319 101 C320 153 243 154 242 102Z"/>
+      <circle cx="280" cy="102" r="30" fill="#fff8d7" stroke-width="3.5"/>
+      <path fill="none" stroke-width="4.5" d="M280 79 v4 M303 102 h-4 M280 125 v-4 M257 102 h4"/>
+      <path fill="none" stroke-width="6" d="M266 95 L280 102"/>
+      <path fill="none" stroke="#dc4432" stroke-width="5.5" d="M280 102 L292 86"/>
+      <circle cx="280" cy="102" r="4.5" fill="#213344" stroke="none"/>
+    </g>
+  </g>
+
+  <g id="oven-cavity" stroke="#213344" stroke-linejoin="round">
+    <path fill="#42526a" stroke-width="7.5" d="M95 196 Q95 174 119 174 L441 174 Q465 175 465 196
+      L466 406 Q466 429 442 429 H117 Q94 429 94 406Z"/>
+    <g clip-path="url(#oven-opening)" stroke-width="5">
+      <path fill="#242f43" d="M89 166 H473 L414 211 H149Z"/>
+      <path fill="#74869b" d="M86 435 L151 372 H409 L474 435Z"/>
+      <path fill="url(#oven-interior)" d="M149 231 Q149 210 171 210 H389 Q411 210 411 231 V353
+        Q411 375 391 375 H169 Q149 375 149 353Z"/>
+      <path fill="none" stroke="#243347" stroke-width="10" stroke-linecap="round"
+        d="M107 274 L142 265 M454 274 L420 265 M106 392 L142 366 M454 392 L419 366"/>
+      <path fill="none" stroke="#acbdce" stroke-width="4.5" stroke-linecap="round"
+        d="M107 271 L142 262 M454 271 L420 262 M106 389 L142 363 M454 389 L419 363"/>
+      <g id="oven-rack" stroke-linecap="round">
+        <path fill="none" stroke="#213344" stroke-width="12" d="M99 359 L145 313 H415 L461 359Z"/>
+        <path fill="none" stroke="#adc8db" stroke-width="5" d="M99 357 L145 311 H415 L461 357
+          M171 312 L139 358 M199 312 L175 358 M226 312 L210 358 M253 312 L245 358
+          M280 312 V358 M307 312 L315 358 M334 312 L350 358 M361 312 L385 358 M389 312 L421 358"/>
+        <path fill="url(#oven-steel)" stroke-width="4.5" d="M95 355 Q282 352 466 355 V366 H95Z"/>
+      </g>
+      <path fill="#142438" opacity=".5" stroke="none" d="M94 197 L126 220 V417 L95 433Z M466 197 L442 215 V409 L466 433Z"/>
+    </g>
+  </g>
+
+  <!-- Reveal the sample tray or put custom rack artwork inside oven-contents. -->
+  <g id="oven-contents" clip-path="url(#oven-opening)">
+    <g id="oven-tray" display="none">
+      <path fill="url(#oven-steel)" stroke="#213344" stroke-width="5.5" stroke-linejoin="round"
+        d="M117 342 L145 301 Q148 297 157 297 H403 Q412 297 415 301 L443 342Z"/>
+      <path fill="#7696b1" d="M154 307 H406 L431 341 H129Z"/>
+      <!-- Put food here, back row first. The front edge hides its base. -->
+      <g id="oven-food"></g>
+      <path fill="url(#oven-steel)" stroke="#213344" stroke-width="5" stroke-linejoin="round"
+        d="M115 338 Q280 335 445 338 L441 351 Q439 357 429 357 H131 Q122 357 119 351Z"/>
+      <path fill="none" stroke="#fffde6" stroke-width="4" stroke-linecap="round" d="M130 343 Q192 341 262 342"/>
+    </g>
+  </g>
+
+  <!-- Show one door group at a time. Both sit in front of the same rack. -->
+  <g id="oven-open" stroke="#213344" stroke-linejoin="round">
+    <path fill="#234759" opacity=".16" stroke="none"
+      d="M38 565 C53 541 507 534 544 565 Q566 592 295 592 Q39 594 38 565Z"/>
+    <path fill="url(#oven-steel)" stroke-width="6" d="M132 538 H163 V571 H132Z M397 538 H428 V571 H397Z"/>
+    <use xlink:href="#oven-grip" transform="translate(0 374)"/>
+    <path fill="url(#oven-enamel)" stroke-width="7.5"
+      d="M85 431 L475 431 L531 526 V544 Q531 560 508 560 Q280 564 52 560 Q29 560 29 544 V526Z"/>
+    <path fill="url(#oven-mint)" stroke-width="6.5"
+      d="M86 430 L474 430 L529 520 Q539 539 512 539 Q279 543 48 539 Q22 539 31 520Z"/>
+    <path fill="#3c4a5d" stroke-width="5.5"
+      d="M104 439 L457 439 L505 516 Q510 526 494 526 Q278 530 65 526 Q51 526 56 516Z"/>
+    <path fill="url(#oven-glass)" stroke-width="5"
+      d="M126 449 L434 449 L468 505 Q471 512 461 512 Q280 515 99 512 Q89 512 93 505Z"/>
+    <path fill="#dffefa" opacity=".36" stroke="none" d="M196 452 H263 L174 510 H111Z M286 452 H308 L222 510 H199Z"/>
+    <path fill="#c7f7fc" opacity=".62" stroke="none" d="M352 507 Q440 506 448 501 L435 476 L459 507Z"/>
+    <path fill="#fffce2" stroke="none" d="M42 522 L78 465 L50 522 Q47 530 76 533 Q34 536 42 522Z"/>
+    <path fill="#50657c" stroke-width="4.5" d="M95 420 H128 L124 446 H87Z M432 420 H465 L473 446 H436Z"/>
+  </g>
+
+  <g id="oven-closed" display="none" stroke="#213344" stroke-linejoin="round">
+    <!-- The door frame has a real window, with a translucent reflection over the rack. -->
+    <path fill="url(#oven-enamel)" fill-rule="evenodd" stroke-width="7"
+      d="M79 180 Q79 161 101 161 Q280 163 459 161 Q481 161 481 180
+         L482 422 Q482 449 456 449 Q278 453 103 449 Q78 449 78 422Z
+         M109 249 Q109 221 138 221 H422 Q451 221 451 249 L452 391
+         Q452 418 425 418 Q280 421 135 418 Q108 418 108 391Z"/>
+    <path fill="#14576b" stroke="none" opacity=".5"
+      d="M85 420 Q88 437 110 437 Q312 441 448 436 Q470 436 471 412 L477 216 L478 423
+         Q478 446 455 445 Q277 449 105 445 Q87 446 85 420Z"/>
+    <path fill="#354759" fill-rule="evenodd" stroke="none"
+      d="M109 249 Q109 221 138 221 H422 Q451 221 451 249 L452 391
+         Q452 418 425 418 Q280 421 135 418 Q108 418 108 391Z
+         M117 252 Q117 229 141 229 H419 Q443 229 443 252 L444 388 Q444 410 421 410
+         Q280 413 139 410 Q116 410 116 388Z"/>
+    <path fill="#11283e" fill-opacity=".2" stroke="#172839" stroke-width="6"
+      d="M117 252 Q117 229 141 229 H419 Q443 229 443 252 L444 388 Q444 410 421 410
+         Q280 413 139 410 Q116 410 116 388Z"/>
+    <path stroke="none" fill="#b6d9e6" opacity=".16"
+      d="M119 277 L151 232 H205 L119 352Z M119 371 L220 232 H239 L119 395Z
+         M354 408 L440 290 V321 L377 408Z"/>
+    <path stroke="none" fill="#fffbd6" d="M88 286 V189 Q87 168 115 170 Q98 174 97 196Z"/>
+    <path fill="#164454" stroke="none" opacity=".47" d="M116 193 Q116 214 135 215 H432 Q452 215 450 187Z"/>
+    <path fill="url(#oven-steel)" stroke-width="4.5"
+      d="M135 180 H161 V201 Q160 214 147 214 Q135 214 135 201Z
+         M399 180 H425 V201 Q425 214 412 214 Q399 214 399 201Z"/>
+    <use xlink:href="#oven-grip"/>
+    <path stroke="#165e72" stroke-width="4.5" fill="none" stroke-linecap="round"
+      d="M415 431 l7 -5 M428 431 l8 -6 M442 431 l8 -6"/>
+  </g>
+</svg>
