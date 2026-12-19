@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="416" viewBox="0 0 800 416"
+     role="img" aria-labelledby="frying-pan-title frying-pan-description">
+  <title id="frying-pan-title">Frying pan</title>
+  <desc id="frying-pan-description">A shallow teal pan with a dark cooking surface, a silver rim and a long coral handle pointing up to the right.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="frying-pan-contents" clip="frying-pan-opening" purpose="food inside the pan"/>
+      <slot idref="frying-pan-raised" clip="frying-pan-front-cutoff" purpose="tall food or a utensil"/>
+      <ellipse cx="285" cy="224" rx="196" ry="72" purpose="suggested area for food on the base"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="frying-pan-steel" x1="13%" y1="15%" x2="71%" y2="96%">
+      <stop stop-color="#fffce7"/><stop offset=".48" stop-color="#bbd9e8"/><stop offset="1" stop-color="#678ba8"/>
+    </linearGradient>
+    <linearGradient id="frying-pan-rim" gradientUnits="userSpaceOnUse" x1="108" y1="99" x2="426" y2="339">
+      <stop stop-color="#fffce7"/><stop offset=".48" stop-color="#bbd9e8"/><stop offset="1" stop-color="#678ba8"/>
+    </linearGradient>
+    <linearGradient id="frying-pan-coral" x1="42%" y1="0%" x2="54%" y2="100%">
+      <stop stop-color="#ffb19b"/><stop offset=".4" stop-color="#ff6258"/><stop offset="1" stop-color="#ce3248"/>
+    </linearGradient>
+    <linearGradient id="frying-pan-wall" x1="25%" y1="20%" x2="75%" y2="72%">
+      <stop stop-color="#293448"/><stop offset=".52" stop-color="#414f65"/><stop offset="1" stop-color="#75879a"/>
+    </linearGradient>
+    <radialGradient id="frying-pan-base" cx="36%" cy="32%" r="77%">
+      <stop stop-color="#65768b"/><stop offset=".65" stop-color="#4c5b71"/><stop offset="1" stop-color="#344359"/>
+    </radialGradient>
+    <radialGradient id="frying-pan-enamel" gradientUnits="userSpaceOnUse" cx="117" cy="295" r="377">
+      <stop stop-color="#78ebd4"/><stop offset=".42" stop-color="#23c6bc"/>
+      <stop offset=".83" stop-color="#0ca2a4"/><stop offset="1" stop-color="#117c89"/>
+    </radialGradient>
+    <!-- The two lower curves follow the near edge of the cooking surface. -->
+    <clipPath id="frying-pan-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M40 192 C43 130 153 82 284 83 C421 81 531 130 532 191
+               C535 253 423 303 286 304 C153 306 39 256 40 192Z"/>
+    </clipPath>
+    <clipPath id="frying-pan-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M40 192 V0 H532 V191 C535 253 423 303 286 304 C153 306 39 256 40 192Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="frying-pan-shadow" fill="#234759">
+    <path opacity=".13" d="M96 349 C130 297 489 291 565 340 C628 384 433 398 297 396 C167 394 77 378 96 349Z"/>
+    <path opacity=".16" d="M128 351 C158 324 442 328 488 352 C536 378 380 389 264 385 C177 383 107 369 128 351Z"/>
+  </g>
+
+  <g id="frying-pan-handle" transform="translate(497 144) rotate(-18)"
+     stroke="#213344" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#frying-pan-steel)" stroke-width="8"
+      d="M-48 -29 Q-7 -24 15 -23 L98 -29 L102 20 Q36 18 7 32 L-40 45Z"/>
+    <path fill="#53728d" stroke="none" d="M7 12 Q45 8 82 7 L83 17 Q37 18 13 25Z"/>
+    <path fill="#fffdeb" stroke="none" d="M-3 -19 Q26 -19 66 -23 L65 -12 L2 -14Z"/>
+    <path fill="url(#frying-pan-coral)" fill-rule="evenodd" stroke-width="8"
+      d="M66 -33 C137 -30 176 -42 248 -43
+         C302 -45 323 20 264 32 C215 40 137 25 72 31
+         Q54 32 53 11 L52 -14 Q52 -33 66 -33Z
+         M237 -6 C237 -27 269 -28 269 -6 C269 14 237 15 237 -6Z"/>
+    <path fill="#9d2141" opacity=".64" stroke="none"
+      d="M60 8 C110 21 199 19 255 17 Q282 15 291 -4 Q287 23 259 29
+         C193 35 132 21 73 27 Q59 27 60 8Z"/>
+    <path fill="#fffad9" stroke="none" d="M74 -22 C131 -21 191 -34 230 -33
+      Q171 -22 80 -12 Q64 -12 74 -22Z M251 18 Q273 14 280 -7 Q277 16 263 18Z"/>
+    <path stroke="#fff9de" stroke-width="5" fill="none" d="M91 -3 l24 -2"/>
+    <path stroke="#a92742" stroke-width="4.5" fill="none" d="M197 6 l6 -8 M208 6 l8 -11 M220 4 l5 -8"/>
+  </g>
+
+  <g id="frying-pan-back">
+    <path fill="url(#frying-pan-rim)" stroke="#213344" stroke-width="8"
+      d="M24 192 C24 119 142 67 284 67 C431 65 547 119 548 191
+         C551 263 433 320 286 320 C140 321 23 264 24 192Z"/>
+    <g clip-path="url(#frying-pan-opening)">
+      <path fill="url(#frying-pan-wall)" d="M35 78 H538 V309 H35Z"/>
+      <path fill="#17283b" opacity=".56" d="M36 74 H541 V192
+        C500 106 290 75 142 146 Q72 184 59 256 L30 256Z"/>
+      <path fill="#b1d2df" opacity=".51" d="M398 114 Q457 126 499 174 L486 190 Q463 151 398 114Z M505 183 Q514 195 514 209 L502 217Z"/>
+      <path fill="url(#frying-pan-base)" stroke="#2b3a4e" stroke-width="4.5"
+        d="M66 230 C68 177 164 133 284 134 C407 133 505 176 506 231
+           C507 286 407 330 285 330 C165 332 65 284 66 230Z"/>
+      <path fill="#9cbbce" opacity=".6" d="M96 221 C115 170 223 144 297 146
+        C207 153 127 179 96 221Z"/>
+      <path fill="#91abbd" opacity=".6" d="M464 211 Q483 227 468 252 Q476 225 464 211Z"/>
+      <g fill="url(#frying-pan-steel)" stroke="#213344" stroke-width="4">
+        <ellipse cx="424" cy="135" rx="10" ry="9" transform="rotate(15 424 135)"/>
+        <ellipse cx="467" cy="156" rx="10" ry="9" transform="rotate(29 467 156)"/>
+      </g>
+    </g>
+    <path fill="none" stroke="#213344" stroke-width="5"
+      d="M40 192 C43 130 153 82 284 83 C421 81 531 130 532 191"/>
+    <path fill="#fffff0" d="M58 140 Q111 84 253 75 Q122 89 70 142 Q54 153 58 140Z"/>
+  </g>
+
+  <!-- Insert food here. A flat portion can be centered at (285,224). -->
+  <g id="frying-pan-contents" clip-path="url(#frying-pan-opening)"></g>
+  <!-- Insert taller food or a utensil here to cross the back rim. -->
+  <g id="frying-pan-raised" clip-path="url(#frying-pan-front-cutoff)"></g>
+
+  <g id="frying-pan-front" stroke="#213344" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#frying-pan-enamel)" stroke-width="8"
+      d="M25 200 C33 239 56 299 91 326 C128 358 207 380 287 379
+         C379 380 452 355 488 317 Q527 276 547 199
+         C527 256 423 309 286 310 C150 311 49 263 25 200Z"/>
+    <g stroke="none">
+      <path fill="#17556f" opacity=".43" d="M40 234 C107 365 464 365 529 235 C446 350 126 348 40 234Z"/>
+      <path fill="#12536c" opacity=".45" d="M203 368 C338 380 474 333 512 270 Q463 406 203 368Z"/>
+      <path fill="#c6ffdd" opacity=".53" d="M54 265 Q92 298 154 317 Q101 309 87 304 Q68 285 54 265Z"/>
+      <path fill="#fffde1" d="M92 301 Q103 300 123 311 Q136 329 160 342
+        Q165 352 148 346 Q114 336 92 301Z M176 349 Q184 348 192 354 Q197 363 182 358 Q174 355 176 349Z"/>
+    </g>
+    <path stroke="#15556b" stroke-width="4.5" fill="none" d="M396 350 l10 -8 M412 347 l13 -13 M433 337 l9 -10"/>
+    <path fill="url(#frying-pan-rim)" stroke="none"
+      d="M24 192 C23 264 140 321 286 320 C433 320 551 263 548 191
+         L532 191 C535 253 423 303 286 304 C153 306 39 256 40 192Z"/>
+    <path fill="none" stroke-width="5.5" d="M532 191 C535 253 423 303 286 304 C153 306 39 256 40 192"/>
+    <path fill="none" stroke-width="8" d="M24 192 C23 264 140 321 286 320 C433 320 551 263 548 191"/>
+    <path fill="#ffffef" stroke="none" d="M49 232 Q98 286 200 305 C117 295 66 260 49 232Z"/>
+    <path fill="none" stroke="#f2ffff" stroke-width="4.5" d="M220 308 l20 2"/>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="400" viewBox="0 0 560 400"
+     role="img" aria-labelledby="bowl-title bowl-description">
+  <title id="bowl-title">Teal mixing bowl</title>
+  <desc id="bowl-description">A deep bowl seen from slightly above, with a rolled mint rim and a wavy cream stripe.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="bowl-contents" clip="bowl-opening" purpose="level fill" />
+      <slot idref="bowl-raised" clip="bowl-front-cutoff" purpose="heaped food or utensil" />
+      <ellipse cx="276" cy="166" rx="203" ry="67" purpose="suggested surface before clipping" />
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="bowl-lip" gradientUnits="userSpaceOnUse" x1="125" y1="47" x2="385" y2="201">
+      <stop stop-color="#fffbd7"/>
+      <stop offset=".44" stop-color="#baf6de"/>
+      <stop offset="1" stop-color="#48c8bc"/>
+    </linearGradient>
+    <linearGradient id="bowl-inside" x1="24%" y1="12%" x2="68%" y2="87%">
+      <stop stop-color="#14878b"/>
+      <stop offset=".48" stop-color="#50cbbd"/>
+      <stop offset="1" stop-color="#c1f6d9"/>
+    </linearGradient>
+    <radialGradient id="bowl-glaze" gradientUnits="userSpaceOnUse" cx="142" cy="205" r="345">
+      <stop stop-color="#78ebd4"/>
+      <stop offset=".44" stop-color="#23c6bc"/>
+      <stop offset=".8" stop-color="#0ca2a4"/>
+      <stop offset="1" stop-color="#117c89"/>
+    </radialGradient>
+    <linearGradient id="bowl-stripe">
+      <stop stop-color="#fffad1"/>
+      <stop offset=".46" stop-color="#fff6cb"/>
+      <stop offset="1" stop-color="#8ddaca"/>
+    </linearGradient>
+
+    <!-- The curved lower edge of each clip follows the inside of the near rim. -->
+    <clipPath id="bowl-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M46 119 C47 78 151 47 271 47 C400 45 504 75 505 117
+               C507 158 405 192 278 192 C154 194 47 161 46 119Z"/>
+    </clipPath>
+    <clipPath id="bowl-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M46 119 V0 H505 V117 C507 158 405 192 278 192 C154 194 47 161 46 119Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="bowl-shadow" fill="#234759">
+    <path opacity=".13" d="M144 351 C183 324 400 312 489 337 C540 352 507 371 422 377
+      C316 386 202 380 157 369 Q128 360 144 351Z"/>
+    <path opacity=".16" d="M165 356 C188 339 381 336 417 352 C449 367 361 373 275 372
+      C217 372 147 368 165 356Z"/>
+  </g>
+
+  <g id="bowl-back" stroke="#213344" stroke-linejoin="round">
+    <path fill="url(#bowl-lip)" stroke-width="7.5" d="M25 119
+      C24 63 143 28 270 28 C410 25 526 62 526 117
+      C526 175 413 214 278 214 C145 215 26 178 25 119Z"/>
+    <path stroke="none" fill="#213344" d="M23 127 C13 73 122 21 278 25
+      C142 30 31 65 28 121Z"/>
+    <g clip-path="url(#bowl-opening)" stroke="none">
+      <path fill="url(#bowl-inside)" d="M42 42H510V197H42Z"/>
+      <!-- The far wall falls into shade just under the lip. -->
+      <path fill="#135569" opacity=".37" d="M39 128 V40 H513 V123
+        C493 78 394 61 293 64 C151 67 88 108 113 179 L93 184Z"/>
+      <path fill="#ecffe2" opacity=".31" d="M145 186 C219 134 370 145 435 112
+        Q468 100 501 80 L518 185 L285 207Z"/>
+      <path fill="#e9ffdf" d="M438 94 Q448 87 451 95 Q460 110 455 127
+        Q452 135 439 133 Q436 131 439 122 Q442 111 437 102 Q434 97 438 94Z"/>
+      <path fill="#e9ffdf" opacity=".68" d="M465 107 Q469 104 471 110 Q474 120 469 126
+        Q464 131 464 124Z"/>
+    </g>
+    <path fill="none" stroke-width="5" d="M46 119 C47 78 151 47 271 47 C400 45 504 75 505 117"/>
+    <path fill="#213344" stroke="none" d="M47 119 Q48 61 227 49
+      C126 61 59 82 47 119Z"/>
+    <path fill="#fffef0" stroke="none" d="M54 87 C80 58 156 41 218 39
+      C158 47 93 62 60 89 Q51 95 54 87Z"/>
+  </g>
+
+  <!-- Insert SVG children here in viewBox coordinates. For a level fill, try
+       <ellipse cx="276" cy="166" rx="203" ry="67" fill="#ffda72"/> -->
+  <g id="bowl-contents" clip-path="url(#bowl-opening)"></g>
+  <!-- Insert a mound or utensil here to cross the back rim but stay behind the front. -->
+  <g id="bowl-raised" clip-path="url(#bowl-front-cutoff)"></g>
+
+  <g id="bowl-front" stroke="#213344" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#15888c" stroke-width="7" d="M174 320 L378 320 L376 345
+      C372 375 184 377 176 346Z"/>
+    <path fill="#66d4bd" stroke="none" d="M180 338 Q209 354 264 359
+      Q198 358 181 345Z"/>
+    <path fill="url(#bowl-glaze)" stroke-width="8" d="M37 140
+      C45 190 60 244 98 285 C137 329 193 350 271 351
+      C354 353 417 329 456 283 C493 240 510 177 514 137
+      C476 181 385 201 276 201 C174 203 78 184 37 140Z"/>
+    <g stroke="none">
+      <path fill="#213344" d="M44 162 Q79 338 263 354
+        C109 350 58 235 44 162Z M272 352 C438 343 483 231 507 163
+        C484 300 391 356 272 352Z"/>
+      <path fill="#075877" opacity=".30" d="M494 164
+        C463 284 364 347 218 343 Q253 350 291 347
+        C417 342 488 275 509 152Z"/>
+      <path fill="#195069" opacity=".33" d="M42 155 C90 245 453 263 506 160
+        C420 225 135 220 42 155Z"/>
+      <path fill="#b2ffde" opacity=".45" d="M55 180
+        Q66 226 102 273 Q134 312 181 326 Q96 270 89 204Z"/>
+      <path fill="#fffde3" d="M110 241 C115 236 123 241 127 249
+        Q132 259 144 273 C151 283 142 286 133 279 Q116 267 109 249 Q107 244 110 241Z"/>
+      <path fill="#fffde3" d="M152 289 C158 284 173 295 167 301 C160 307 147 295 152 289Z"/>
+      <path fill="#96f0d3" d="M411 304 Q456 269 473 221 Q461 278 411 304Z"/>
+    </g>
+    <path fill="none" stroke="url(#bowl-stripe)" stroke-width="9"
+      d="M58 193 Q73 224 101 213
+         C115 239 152 249 174 233 C198 263 245 266 275 241
+         C299 263 351 265 374 233 C397 250 435 235 445 212 Q471 224 493 190"/>
+    <g fill="none" stroke="#15556b" stroke-width="4.5" opacity=".64">
+      <path d="M367 306 q6 -3 11 -10 M380 306 q12 -8 18 -19 M400 294 l7 -9"/>
+    </g>
+    <!-- Rolled rim covers the cut edge of any contents. -->
+    <path fill="url(#bowl-lip)" stroke="none" d="M25 119
+      C26 178 145 215 278 214 C413 214 526 175 526 117
+      L505 117 C507 158 405 192 278 192 C154 194 47 161 46 119
+      Z"/>
+    <path fill="none" stroke-width="5.5" d="M505 117 C507 158 405 192 278 192 C154 194 47 161 46 119"/>
+    <path fill="none" stroke-width="7.5" d="M25 119 C26 178 145 215 278 214 C413 214 526 175 526 117"/>
+    <path fill="#213344" stroke="none" d="M180 185 C262 196 414 188 472 153
+      C423 189 282 204 180 185Z"/>
+    <path fill="#fffef0" stroke="none" d="M44 146 C64 170 118 190 181 197
+      C124 195 57 175 44 146Z"/>
+    <path fill="none" stroke="#efffde" stroke-width="5" d="M201 199 l16 2"/>
+  </g>
+</svg>
