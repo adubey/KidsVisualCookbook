@@ -1,8 +1,8 @@
 # Kids Visual Cookbook
 
-Picture recipes for preschoolers and grown-ups to cook together. Follow the pictures to find each ingredient, measure it and see where it goes. The heat symbol marks the grown-up’s turn.
+Picture recipes for preschoolers and grown-ups to cook together. Follow the pictures to find each ingredient, measure it and see where it goes. The heat or cold symbol and “Grown-up only” label mark the grown-up’s turn.
 
-**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf) · [No-bake oat bites](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf) · [Cheese quesadillas](recipes/cheese-quesadillas/Cheese-Quesadillas.pdf) · [French toast](recipes/french-toast/French-Toast.pdf)
+**Print a recipe** · [Buttermilk pancakes](recipes/trader-joes-buttermilk-pancakes/pancakes.pdf) · [English muffin pizzas](recipes/english-muffin-pizzas/English-Muffin-Pizzas.pdf) · [Crunchy bean tacos](recipes/crunchy-bean-tacos/Crunchy-Bean-Tacos.pdf) · [No-bake oat bites](recipes/no-bake-oat-bites/No-Bake-Oat-Bites.pdf) · [Cheese quesadillas](recipes/cheese-quesadillas/Cheese-Quesadillas.pdf) · [French toast](recipes/french-toast/French-Toast.pdf) · [Color-changing lemonade](recipes/color-changing-lemonade/Color-Changing-Lemonade.pdf) · [Ice cream in a bag](recipes/ice-cream-in-a-bag/Ice-Cream-in-a-Bag.pdf)
 
 ## Buttermilk pancakes
 
@@ -136,6 +136,53 @@ Makes 4 slices.
 3. Dip each slice in the egg mixture. Turn once to coat both sides. Let extra mixture drip back into the dish. Repeat for all 4 slices.
 4. **Grown-up only.** Cook in the hot skillet for about 2–3 minutes per side, flipping with a spatula, until golden and the egg is fully set.
 5. **Grown-up only.** Move the hot toast to a plate with a spatula. Let it cool until safe to eat, then serve.
+
+## Color-changing lemonade
+
+**[Open the printable color-changing lemonade recipe (PDF)](recipes/color-changing-lemonade/Color-Changing-Lemonade.pdf)** · Two US Letter pages · Print in portrait at 100%.
+
+[![Measured water, shredded red cabbage, sugar and lemon juice.](recipes/color-changing-lemonade/preview-1.jpg)](recipes/color-changing-lemonade/Color-Changing-Lemonade.pdf)
+[![A grown-up boils and strains cabbage water, stirs in sugar and cools it. Divide between two glasses, add lemon juice and stir to change purple lemonade to pink.](recipes/color-changing-lemonade/preview-2.jpg)](recipes/color-changing-lemonade/Color-Changing-Lemonade.pdf)
+
+Makes 2 small drinks.
+
+### Ingredients
+
+- 1½ cups water
+- ¼ cup shredded red cabbage
+- 2 tablespoons sugar
+- ¼ cup lemon juice
+
+### Steps
+
+1. **Grown-up only.** Bring the water and cabbage to a boil in a small saucepan. Simmer for 3 minutes, until purple.
+2. **Grown-up only.** Strain into a heatproof pitcher. Remove the cabbage. Stir the sugar into the liquid and let it cool completely.
+3. Divide the purple liquid between two clear cups.
+4. Add 2 tablespoons of lemon juice to each cup. Watch the pink swirls, then stir. The acid in the lemon juice changes the color of the cabbage pigment.
+
+## Ice cream in a bag
+
+**[Open the printable ice cream in a bag recipe (PDF)](recipes/ice-cream-in-a-bag/Ice-Cream-in-a-Bag.pdf)** · Two US Letter pages · Print in portrait at 100%.
+
+[![Measured half-and-half, sugar, vanilla extract, ice and coarse salt.](recipes/ice-cream-in-a-bag/preview-1.jpg)](recipes/ice-cream-in-a-bag/Ice-Cream-in-a-Bag.pdf)
+[![Mix and seal a small bag, place it in a bigger bag of ice and salt, wrap in a towel and shake. A grown-up rinses and dries the inner bag and serves the ice cream.](recipes/ice-cream-in-a-bag/preview-2.jpg)](recipes/ice-cream-in-a-bag/Ice-Cream-in-a-Bag.pdf)
+
+Makes 1 small serving.
+
+### Ingredients
+
+- ½ cup half-and-half
+- 1 tablespoon sugar
+- ¼ teaspoon vanilla extract
+- 4 cups ice cubes
+- ⅓ cup coarse salt for the ice
+
+### Steps
+
+1. Pour the half-and-half, sugar and vanilla into a pint-size freezer bag. Seal it tightly.
+2. **Grown-up only.** Put the ice and salt into a gallon-size freezer bag. Nest the sealed small bag in the ice and seal the big bag.
+3. Wrap the big bag in a thick towel. Take turns shaking for 5–10 minutes, until the mixture thickens like soft ice cream. Keep bare hands off the icy bag.
+4. **Grown-up only.** Remove the inner bag, rinse off the salt and dry it before opening. Discard the ice and salt. Spoon the ice cream into a bowl.
 
 ## Making more picture recipes
 
