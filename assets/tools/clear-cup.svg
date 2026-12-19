@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="470" viewBox="0 0 560 470" role="img" aria-labelledby="clear-cup-title clear-cup-description">
+  <title id="clear-cup-title">Clear cup</title>
+  <desc id="clear-cup-description">An empty transparent tumbler with a rounded aqua rim, a thick base and two bright reflections.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="clear-cup-contents" clip="clear-cup-interior" purpose="level fill"/>
+      <slot idref="clear-cup-raised" clip="clear-cup-front-cutoff" purpose="heap or utensil"/>
+      <ellipse cx="279" cy="230" rx="175" ry="46" purpose="suggested surface"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="clear-cup-glass" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#f1ffff"/>
+      <stop offset="0.50" stop-color="#9fe6f4"/>
+      <stop offset="1.00" stop-color="#519eba"/>
+    </linearGradient>
+    <clipPath id="clear-cup-interior" clipPathUnits="userSpaceOnUse">
+      <path d="M104 93 C105 19 452 18 454 93 L403 388C400 428 158 428 156 388Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="clear-cup-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M104 93 V0 H454 V93 C451 167 106 166 104 93Z" fill="#213344"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="clear-cup-shadow">
+      <g transform="translate(302 430) scale(0.875 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g id="clear-cup-back">
+      <path d="M104 93H454 L403 388C400 428 158 428 156 388Z" fill="url(#clear-cup-glass)" opacity="0.34"/>
+      <path d="M104 93L149 394C158 452 404 451 411 394L454 93" fill="none" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="280" cy="394" rx="131" ry="42" fill="#8fcddd" stroke="#213344" stroke-width="5"/>
+      <ellipse cx="280" cy="389" rx="115" ry="29" fill="#d5f4f9" stroke="#213344" stroke-width="4"/>
+      <path d="M104 93 C105 19 452 18 454 93 C451 167 106 166 104 93Z" fill="url(#clear-cup-glass)" opacity="0.48"/>
+      <path d="M104 93 C105 19 452 18 454 93" fill="none" stroke="#213344" stroke-width="5"/>
+      <path d="M91 93C91 1 468 2 467 93" fill="none" stroke="#213344" stroke-width="8"/>
+    </g>
+    <!-- Example for clear-cup-contents in viewBox coordinates: <path d="M104 230h350V470H104Z" fill="#9750ba"/><ellipse cx="279" cy="230" rx="175" ry="46" fill="#d590e5" stroke="#213344" stroke-width="4"/> -->
+    <g id="clear-cup-contents" clip-path="url(#clear-cup-interior)"/>
+    <!-- Example for clear-cup-raised: <path d="M104 102 Q182.75 55 237 26 Q279 1 327 28 L454 104 v130 h-350Z" fill="#ffb947" stroke="#213344" stroke-width="6"/> -->
+    <g id="clear-cup-raised" clip-path="url(#clear-cup-front-cutoff)"/>
+    <g id="clear-cup-front">
+      <path d="M104 93L149 394C158 452 404 451 411 394L454 93Z" fill="url(#clear-cup-glass)" opacity="0.14"/>
+      <path d="M400 148L445 120L405 393Q396 418 316 425Q389 404 384 370Z" fill="#227ba0" opacity="0.23"/>
+      <path d="M135 140L166 153L186 324Q183 346 164 332Z M169 353Q179 343 189 351L192 375Q182 390 174 376Z M200 171L208 174L219 267Z" fill="#fffdeb" opacity="0.9"/>
+      <path d="M454 93 C451 167 106 166 104 93 L91 93C91 185 466 183 467 93Z" fill="#bcf6fa" stroke="#213344" stroke-width="5"/>
+      <path d="M91 93C91 185 466 183 467 93" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M115 117Q158 143 227 147Q166 148 115 117Z" fill="#fffdeb"/>
+    </g>
+  </g>
+</svg>

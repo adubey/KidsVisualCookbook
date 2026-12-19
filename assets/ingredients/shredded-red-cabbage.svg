@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="428" viewBox="0 0 560 428" role="img" aria-labelledby="shredded-red-cabbage-title shredded-red-cabbage-description">
+  <title id="shredded-red-cabbage-title">Shredded red cabbage</title>
+  <desc id="shredded-red-cabbage-description">Curly purple and pink cabbage ribbons in front of a cut red cabbage with creamy branching ribs.</desc>
+  <defs>
+    <linearGradient id="shredded-red-cabbage-leaf" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#e684c6"/>
+      <stop offset="0.50" stop-color="#742579"/>
+      <stop offset="1.00" stop-color="#421d52"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="shredded-red-cabbage-shadow">
+      <g transform="translate(287 364) scale(1.200 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g transform="translate(198 181) rotate(-14)">
+      <path d="M-156 4C-173-176 86-202 149-57Q183 46 123 121L-63 135Q-145 116-156 4Z" fill="url(#shredded-red-cabbage-leaf)" stroke="#213344" stroke-width="8"/>
+      <path d="M-140-54Q-150 6-81 71Q-158 26-140-54Z" fill="#ec85ca"/>
+      <ellipse cx="15" cy="-5" rx="130" ry="129" fill="#ffe3ef" stroke="#213344" stroke-width="7"/>
+      <g transform="scale(1)">
+        <path d="M15 116C-89 110-135-49-28-99Q42-137 99-72Q120-44 83-62Q-7-142-68-40C-92 16-60 55-21 74Q-103-61 15-81Q52-85 74-56C-1-105-73 4 15 116Z M36 108C42 52 126 53 91-37Q77-54 67-27C100 49 14 27 36 108Z" fill="#912771"/>
+      </g>
+      <g transform="scale(0.56)">
+        <path d="M15 116C-89 110-135-49-28-99Q42-137 99-72Q120-44 83-62Q-7-142-68-40C-92 16-60 55-21 74Q-103-61 15-81Q52-85 74-56C-1-105-73 4 15 116Z M36 108C42 52 126 53 91-37Q77-54 67-27C100 49 14 27 36 108Z" fill="#912771"/>
+      </g>
+      <g transform="scale(0.27)">
+        <path d="M15 116C-89 110-135-49-28-99Q42-137 99-72Q120-44 83-62Q-7-142-68-40C-92 16-60 55-21 74Q-103-61 15-81Q52-85 74-56C-1-105-73 4 15 116Z M36 108C42 52 126 53 91-37Q77-54 67-27C100 49 14 27 36 108Z" fill="#912771"/>
+      </g>
+      <path d="M-1 119L19 56L54 120Z" fill="#fffdeb"/>
+    </g>
+    <path d="M104 317Q326 143 441 260L467 323Q332 403 104 339Z" fill="#68245d"/>
+    <g transform="translate(342 206) rotate(12) scale(1)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#ba4297" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(387 245) rotate(-11) scale(1)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#763178" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(263 241) rotate(-21) scale(1.2)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#e077bb" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(167 279) rotate(9) scale(1)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#ba4297" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(327 281) rotate(27) scale(1.3)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#763178" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(433 296) rotate(-11) scale(0.93)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#e077bb" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(238 300) rotate(-17) scale(1.14)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#ba4297" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(158 332) rotate(-14) scale(1.1)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#763178" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(331 336) rotate(6) scale(1.32)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#e077bb" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(415 353) rotate(-20) scale(0.81)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#ba4297" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(238 365) rotate(5) scale(1.06)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#763178" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(83 385) rotate(-7) scale(0.55)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#e077bb" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+    <g transform="translate(377 392) rotate(4) scale(0.62)">
+      <path d="M-98 2C-47-54-4 24 41-9Q80-34 99-10L87 9C45-10 34 47-31 15Q-64-2-91 26Z" fill="#ba4297" stroke="#213344" stroke-width="5"/>
+      <path d="M-88 7C-49-38-3 34 46-4Q69-18 86-12C48-12 37 30-23 9Q-65-11-88 7Z" fill="#ffd9ec"/>
+    </g>
+  </g>
+</svg>

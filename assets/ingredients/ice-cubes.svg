@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="410" viewBox="0 0 560 410" role="img" aria-labelledby="ice-cubes-title ice-cubes-description">
+  <title id="ice-cubes-title">Ice cubes</title>
+  <desc id="ice-cubes-description">Three glistening blue ice cubes with tiny air bubbles and melting drops.</desc>
+  <defs>
+    <linearGradient id="ice-cubes-ice" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#f1ffff"/>
+      <stop offset="0.50" stop-color="#9aeafc"/>
+      <stop offset="1.00" stop-color="#50bcdc"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="ice-cubes-shadow">
+      <g transform="translate(282 363) scale(1.150 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g transform="translate(294 143) rotate(12)">
+      <path d="M-94-43Q-96-61-76-69L5-95Q19-99 34-92L87-66Q100-58 98-37L90 57Q89 72 72 76L-13 98Q-31 103-44 92L-88 56Q-97 48-96 32Z" fill="url(#ice-cubes-ice)" stroke="#213344" stroke-width="8"/>
+      <path d="M-87-54Q-23-5-11-16L90-56L18-93Z" fill="#ddffff"/>
+      <path d="M-23-9L92-49L84 58Q84 68 61 72L-19 93Z" fill="#208cc7" opacity="0.39"/>
+      <path d="M-92-53L-36-15Q-25-7-6-15L93-54M-24-10L-28 94" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M-75-51Q-79-58-64-61L9-86Q22-88 32-80L-45-50Q-69-42-75-51Z M-82-29Q-72-36-67-21L-69 27Q-79 45-82 23Z M-12 8L62-27L-12 36Z M-11 46L30 27L-12 56Z" fill="#fffdeb"/>
+      <path d="M-14 82Q63 50 80-12L74 50Q75 60 53 65Z" fill="#3886ba"/>
+      <ellipse cx="52" cy="22" rx="10" ry="12" fill="#b5faff"/>
+      <ellipse cx="35" cy="41" rx="5" ry="6" fill="#ecffff"/>
+    </g>
+    <g transform="translate(157 268) rotate(-9)">
+      <path d="M-94-43Q-96-61-76-69L5-95Q19-99 34-92L87-66Q100-58 98-37L90 57Q89 72 72 76L-13 98Q-31 103-44 92L-88 56Q-97 48-96 32Z" fill="url(#ice-cubes-ice)" stroke="#213344" stroke-width="8"/>
+      <path d="M-87-54Q-23-5-11-16L90-56L18-93Z" fill="#ddffff"/>
+      <path d="M-23-9L92-49L84 58Q84 68 61 72L-19 93Z" fill="#208cc7" opacity="0.39"/>
+      <path d="M-92-53L-36-15Q-25-7-6-15L93-54M-24-10L-28 94" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M-75-51Q-79-58-64-61L9-86Q22-88 32-80L-45-50Q-69-42-75-51Z M-82-29Q-72-36-67-21L-69 27Q-79 45-82 23Z M-12 8L62-27L-12 36Z M-11 46L30 27L-12 56Z" fill="#fffdeb"/>
+      <path d="M-14 82Q63 50 80-12L74 50Q75 60 53 65Z" fill="#3886ba"/>
+      <ellipse cx="52" cy="22" rx="10" ry="12" fill="#b5faff"/>
+      <ellipse cx="35" cy="41" rx="5" ry="6" fill="#ecffff"/>
+    </g>
+    <g transform="translate(368 281) rotate(7)">
+      <path d="M-94-43Q-96-61-76-69L5-95Q19-99 34-92L87-66Q100-58 98-37L90 57Q89 72 72 76L-13 98Q-31 103-44 92L-88 56Q-97 48-96 32Z" fill="url(#ice-cubes-ice)" stroke="#213344" stroke-width="8"/>
+      <path d="M-87-54Q-23-5-11-16L90-56L18-93Z" fill="#ddffff"/>
+      <path d="M-23-9L92-49L84 58Q84 68 61 72L-19 93Z" fill="#208cc7" opacity="0.39"/>
+      <path d="M-92-53L-36-15Q-25-7-6-15L93-54M-24-10L-28 94" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M-75-51Q-79-58-64-61L9-86Q22-88 32-80L-45-50Q-69-42-75-51Z M-82-29Q-72-36-67-21L-69 27Q-79 45-82 23Z M-12 8L62-27L-12 36Z M-11 46L30 27L-12 56Z" fill="#fffdeb"/>
+      <path d="M-14 82Q63 50 80-12L74 50Q75 60 53 65Z" fill="#3886ba"/>
+      <ellipse cx="52" cy="22" rx="10" ry="12" fill="#b5faff"/>
+      <ellipse cx="35" cy="41" rx="5" ry="6" fill="#ecffff"/>
+    </g>
+    <ellipse cx="95" cy="370" rx="25" ry="11" fill="#88dbef" stroke="#213344" stroke-width="5"/>
+    <ellipse cx="88" cy="368" rx="9" ry="3" fill="#fffdeb"/>
+    <ellipse cx="447" cy="387" rx="13" ry="7" fill="#88dbef" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(497 190) scale(0.48)">
+      <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#82eaff" stroke="#213344" stroke-width="6"/>
+      <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+      <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+    </g>
+  </g>
+</svg>

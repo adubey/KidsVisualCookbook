@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="coarse-salt-title coarse-salt-description">
+  <title id="coarse-salt-title">Coarse salt</title>
+  <desc id="coarse-salt-description">A blue salt canister with a flip-out spout, a wave and a pile of chunky white crystals.</desc>
+  <defs>
+    <linearGradient id="coarse-salt-tin" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fffce4"/>
+      <stop offset="0.50" stop-color="#e9e8db"/>
+      <stop offset="1.00" stop-color="#91a7bd"/>
+    </linearGradient>
+    <linearGradient id="coarse-salt-blue" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#55cfef"/>
+      <stop offset="0.50" stop-color="#2187cc"/>
+      <stop offset="1.00" stop-color="#224478"/>
+    </linearGradient>
+    <linearGradient id="coarse-salt-salt" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fffef0"/>
+      <stop offset="0.50" stop-color="#f9fbff"/>
+      <stop offset="1.00" stop-color="#a9c1d6"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="coarse-salt-shadow">
+      <g transform="translate(286 439) scale(1.185 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M77 97L80 391C83 454 351 458 351 390L355 97Z" fill="url(#coarse-salt-blue)" stroke="#213344" stroke-width="8"/>
+    <path d="M85 149Q206 197 346 148L345 165Q220 213 85 163Z M87 356Q199 407 342 360V376Q223 419 87 371Z" fill="#a7faf4"/>
+    <path d="M73 85C78 38 360 38 360 87V116C352 167 73 161 73 112Z" fill="url(#coarse-salt-tin)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="216" cy="85" rx="143" ry="35" fill="#fffdeb" stroke="#213344" stroke-width="6"/>
+    <path d="M231 91L334 73L318 100L239 104Z" fill="#213344" stroke="#213344" stroke-width="4"/>
+    <path d="M235 96L252 41L344 22L322 79Z" fill="url(#coarse-salt-tin)" stroke="#213344" stroke-width="6"/>
+    <path d="M322 79L344 22L345 81L317 99Z" fill="#83a2b7" stroke="#213344" stroke-width="5"/>
+    <path d="M110 174Q102 294 117 386L141 400L133 181Z" fill="#fffdeb" opacity="0.17"/>
+    <path d="M100 308C153 305 150 206 228 215Q276 219 274 263C243 234 201 288 300 308Q237 351 100 308Z" fill="#fffdeb"/>
+    <path d="M132 306Q172 304 176 268Q183 245 212 242Q180 259 203 296Q221 319 266 313Q211 338 132 306Z" fill="#42d8dc"/>
+    <ellipse cx="287" cy="221" rx="10" ry="10" fill="#fffdeb"/>
+    <ellipse cx="303" cy="245" rx="6" ry="6" fill="#fffdeb"/>
+    <g transform="translate(366 344) rotate(6) scale(1)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(326 374) rotate(18) scale(0.96)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(395 371) rotate(-17) scale(1.2)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(298 402) rotate(28) scale(0.8)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(361 391) rotate(-10) scale(1)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(439 397) rotate(11) scale(1)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(317 425) rotate(22) scale(0.84)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(391 417) rotate(-10) scale(1)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(458 427) rotate(26) scale(0.67)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(238 441) rotate(12) scale(0.54)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(501 401) rotate(-8) scale(0.49)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+    <g transform="translate(353 437) rotate(30) scale(0.69)">
+      <path d="M-28 5L-15-21L11-27L30-9L23 19L-9 26Z" fill="url(#coarse-salt-salt)" stroke="#213344" stroke-width="5"/>
+      <path d="M-26 4L7-6L27-8L21 17L-9 23Z" fill="#b6c4dc"/>
+      <path d="M-8 22L5-6L11-24M-25 4L5-6L27-8" fill="none" stroke="#213344" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

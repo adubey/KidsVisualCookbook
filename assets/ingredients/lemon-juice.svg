@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="lemon-juice-title lemon-juice-description">
+  <title id="lemon-juice-title">Lemon juice</title>
+  <desc id="lemon-juice-description">A lemon-yellow squeeze bottle with a leafy green cap beside a juicy cut lemon.</desc>
+  <defs>
+    <linearGradient id="lemon-juice-zest" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fff89b"/>
+      <stop offset="0.50" stop-color="#ffde25"/>
+      <stop offset="1.00" stop-color="#f29915"/>
+    </linearGradient>
+    <linearGradient id="lemon-juice-green" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#b3e360"/>
+      <stop offset="0.50" stop-color="#51ac49"/>
+      <stop offset="1.00" stop-color="#157264"/>
+    </linearGradient>
+    <linearGradient id="lemon-juice-pulp" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffcc22"/>
+      <stop offset="0.50" stop-color="#ffea67"/>
+      <stop offset="1.00" stop-color="#ffb72a"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="lemon-juice-shadow">
+      <g transform="translate(296 438) scale(1.095 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M143 130Q180 113 174 83H281Q277 119 305 130C424 180 405 375 281 421Q261 451 219 441Q198 441 185 425C46 400 17 197 143 130Z" fill="url(#lemon-juice-zest)" stroke="#213344" stroke-width="8"/>
+    <path d="M84 216C57 376 217 465 341 340Q312 398 275 405Q220 445 145 392Q55 317 84 216Z" fill="#d67318" opacity="0.45"/>
+    <path d="M110 225Q110 186 164 157Q187 151 168 171Q143 191 133 222Q119 245 110 225Z" fill="#fffdeb"/>
+    <ellipse cx="109" cy="253" rx="9" ry="11" fill="#fffdeb"/>
+    <path d="M162 100L162 62L203 50L211 23H245L252 51L291 61V105Q212 122 162 100Z" fill="url(#lemon-juice-green)" stroke="#213344" stroke-width="7"/>
+    <path d="M166 66Q241 78 288 64M181 80V95M199 83V99M219 84V100M240 84V99" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M275 118Q341 31 437 79Q394 168 275 118Z" fill="url(#lemon-juice-green)" stroke="#213344" stroke-width="7"/>
+    <path d="M276 117Q362 79 412 85Q331 103 276 124Z" fill="#213344"/>
+    <g transform="translate(211 287) scale(1.13)">
+      <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#fff8b2" stroke="#213344" stroke-width="6"/>
+      <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+      <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+    </g>
+    <g transform="translate(399 330) rotate(20)">
+      <path d="M-116-12Q-93-134 27-122Q128-112 127-8Q121 114 2 114Q-110 117-116-12Z" fill="url(#lemon-juice-zest)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="-9" cy="-1" rx="104" ry="109" fill="#fffdd9" stroke="#213344" stroke-width="5"/>
+      <g transform="translate(-9 -1) rotate(0)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(45)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(90)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(135)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(180)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(225)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(270)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+      <g transform="translate(-9 -1) rotate(315)">
+        <path d="M-5-14L-29-81Q-32-98 0-96Q36-96 31-81L7-14Q1-5-5-14Z" fill="url(#lemon-juice-pulp)"/>
+        <path d="M1-29L-14-81Q-2-94 1-79Z" fill="#fffdeb" opacity="0.75"/>
+      </g>
+    </g>
+    <g transform="translate(472 173) scale(0.52)">
+      <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#ffe047" stroke="#213344" stroke-width="6"/>
+      <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+      <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+    </g>
+  </g>
+</svg>

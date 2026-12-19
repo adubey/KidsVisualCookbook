@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="half-and-half-title half-and-half-description">
+  <title id="half-and-half-title">Half-and-half</title>
+  <desc id="half-and-half-description">A peach and cream dairy carton with a split milk drop and a blue screw cap.</desc>
+  <defs>
+    <linearGradient id="half-and-half-milk" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fffef1"/>
+      <stop offset="0.50" stop-color="#fff6ce"/>
+      <stop offset="1.00" stop-color="#ccdedd"/>
+    </linearGradient>
+    <linearGradient id="half-and-half-roof" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffcb80"/>
+      <stop offset="0.50" stop-color="#ff8655"/>
+      <stop offset="1.00" stop-color="#ed5546"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="half-and-half-shadow">
+      <g transform="translate(301 441) scale(0.880 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M141 142L214 66L391 61L426 145L419 411L348 444L141 419Z" fill="url(#half-and-half-milk)" stroke="#213344" stroke-width="8"/>
+    <path d="M141 142L348 155L391 61L214 66Z" fill="url(#half-and-half-roof)" stroke="#213344" stroke-width="6"/>
+    <path d="M208 68L208 31L390 26L391 63Z" fill="#ffb776" stroke="#213344" stroke-width="7"/>
+    <path d="M217 43L373 34L220 51Z" fill="#fffdeb"/>
+    <path d="M348 155L426 145L419 411L348 444Z" fill="#b3ced5" stroke="#213344" stroke-width="5"/>
+    <path d="M357 145L391 71L389 116L420 143Z" fill="#ad6862" stroke="#213344" stroke-width="4"/>
+    <path d="M145 207Q240 167 346 216V380Q245 341 145 366Z" fill="url(#half-and-half-roof)"/>
+    <path d="M351 216L421 192L416 356L351 379Z" fill="#ce5343"/>
+    <path d="M156 217Q233 188 315 214Q224 201 156 225Z" fill="#fffdeb"/>
+    <g transform="translate(249 286) rotate(6)">
+      <g transform="translate(0 0) scale(1.16)">
+        <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#ffe293" stroke="#213344" stroke-width="6"/>
+        <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+        <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+      </g>
+      <path d="M0-61C-21-29-72 43 0 56Z" fill="#fffdeb"/>
+    </g>
+    <path d="M152 160L165 162L161 404L152 405Z" fill="#fffdeb" opacity="0.67"/>
+    <path d="M145 393L345 427L414 391L415 409L348 439L145 416Z" fill="#545581" opacity="0.18"/>
+    <g transform="translate(250 102) rotate(4)">
+      <path d="M-44-16V3C-44 37 44 37 44 3V-16Z" fill="#3182af" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="0" cy="-16" rx="44" ry="21" fill="#86e1ed" stroke="#213344" stroke-width="6"/>
+      <path d="M-33-18Q-25-33 18-28Q-19-25-29-14Z" fill="#fffdeb"/>
+      <path d="M-26 5V15M-10 9V20M7 9V20M23 6V15" fill="none" stroke="#213344" stroke-width="4"/>
+    </g>
+  </g>
+</svg>
