@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="water-title water-description">
+  <title id="water-title">Water</title>
+  <desc id="water-description">A ridged clear water bottle with a blue cap, a droplet emblem and a splash beside it.</desc>
+  <defs>
+    <linearGradient id="water-glass" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#e0fbff"/>
+      <stop offset="0.50" stop-color="#b3dbea"/>
+      <stop offset="1.00" stop-color="#639ab8"/>
+    </linearGradient>
+    <linearGradient id="water-blue" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#51bff3"/>
+      <stop offset="1.00" stop-color="#146fb2"/>
+    </linearGradient>
+    <linearGradient id="water-water" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#85f6fb"/>
+      <stop offset="0.50" stop-color="#32bbea"/>
+      <stop offset="1.00" stop-color="#127ec8"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="water-shadow">
+      <g transform="translate(301 441) scale(0.880 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M207 80H322V104C324 126 384 132 385 188L381 214Q369 224 379 240V321Q368 335 382 348V365Q370 376 382 388Q402 450 310 439Q263 454 221 440Q137 449 147 391Q157 379 146 365L146 346Q157 333 148 319V241Q158 223 146 213L143 185C144 140 201 126 207 105Z" fill="url(#water-glass)" stroke="#213344" stroke-width="8"/>
+    <path d="M149 184Q263 205 380 183L377 211Q364 223 375 242V320Q362 337 377 350L378 363Q364 375 378 391Q394 444 310 434Q266 449 221 435Q143 447 151 391Q163 379 151 363L151 347Q160 334 152 317V241Q164 220 151 210Z" fill="url(#water-water)"/>
+    <ellipse cx="264" cy="184" rx="116" ry="17" fill="#aaf5f8" stroke="#213344" stroke-width="4"/>
+    <path d="M151 213Q243 245 376 214M151 346Q269 378 378 347M151 388Q262 414 377 388M219 439L217 416M310 437L312 419" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M148 240Q259 268 380 240V322Q262 352 148 320Z" fill="#ecffed" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(264 286) scale(0.99)">
+      <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#169ae0" stroke="#213344" stroke-width="6"/>
+      <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+      <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+    </g>
+    <path d="M200 91L198 46C196 20 332 19 332 46L330 91Q259 106 200 91Z" fill="url(#water-blue)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="265" cy="45" rx="66" ry="15" fill="#74dfef" stroke="#213344" stroke-width="5"/>
+    <path d="M214 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M232 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M250 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M268 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M286 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M304 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M322 65v17" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M168 181Q163 157 213 136Q182 159 183 178Q177 189 168 181Z M168 194L182 197L185 305Q176 319 169 304Z M168 365L184 369L188 416Q170 416 169 405Z" fill="#fffdeb" opacity="0.84"/>
+    <g transform="translate(446 355) scale(0.86)">
+      <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#58d7f6" stroke="#213344" stroke-width="6"/>
+      <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+      <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+    </g>
+    <g transform="rotate(24 481 260)">
+      <g transform="translate(481 260) scale(0.42)">
+        <path d="M0-61C-7-41-42-8-42 14C-44 70 42 69 42 14C42-9 11-39 0-61Z" fill="#47c6ef" stroke="#213344" stroke-width="6"/>
+        <path d="M-29 13Q-28 1-15-9Q-9-8-14 2L-19 17Q-28 25-29 13Z" fill="#fffdeb"/>
+        <path d="M-12 46Q24 40 34 3Q45 46-12 46Z" fill="#4d6280" opacity="0.28"/>
+      </g>
+    </g>
+  </g>
+</svg>

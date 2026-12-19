@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="390" viewBox="0 0 560 390" role="img" aria-labelledby="small-saucepan-title small-saucepan-description">
+  <title id="small-saucepan-title">Small saucepan</title>
+  <desc id="small-saucepan-description">A deep teal enamel saucepan with a long handle, two rivets and a cream scalloped stripe.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="small-saucepan-contents" clip="small-saucepan-interior" purpose="level fill"/>
+      <slot idref="small-saucepan-raised" clip="small-saucepan-front-cutoff" purpose="heap or utensil"/>
+      <ellipse cx="194" cy="162" rx="143" ry="54" purpose="suggested surface"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="small-saucepan-enamel" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#85ebd5"/>
+      <stop offset="0.50" stop-color="#22c8bd"/>
+      <stop offset="1.00" stop-color="#0e8290"/>
+    </linearGradient>
+    <linearGradient id="small-saucepan-inner" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#136079"/>
+      <stop offset="0.50" stop-color="#4dcac2"/>
+      <stop offset="1.00" stop-color="#c7f9dd"/>
+    </linearGradient>
+    <linearGradient id="small-saucepan-lip" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fffbd7"/>
+      <stop offset="0.50" stop-color="#bbf8db"/>
+      <stop offset="1.00" stop-color="#5acfc1"/>
+    </linearGradient>
+    <clipPath id="small-saucepan-interior" clipPathUnits="userSpaceOnUse">
+      <path d="M43 130 C43 62 344 58 345 129 C344 196 43 198 43 130Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="small-saucepan-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M43 130 V0 H345 V129 C344 196 43 198 43 130Z" fill="#213344"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="small-saucepan-shadow">
+      <g transform="translate(228 344) scale(0.890 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g id="small-saucepan-back">
+      <path d="M312 161L468 57L498 99L331 199Z" fill="#93b4c4" stroke="#213344" stroke-width="7"/>
+      <path d="M367 114L489 28C535 3 560 59 522 82L398 157Q374 157 367 114Z" fill="url(#small-saucepan-enamel)" stroke="#213344" stroke-width="8"/>
+      <path d="M379 116L493 37Q512 27 523 41Q506 35 491 49L382 124Z" fill="#fffdeb"/>
+      <ellipse cx="506" cy="56" rx="13" ry="11" fill="#fffdeb" stroke="#213344" stroke-width="5"/>
+      <path d="M29 130C26 38 359 43 359 129C359 220 29 223 29 130Z" fill="url(#small-saucepan-lip)" stroke="#213344" stroke-width="8"/>
+      <path d="M43 130 C43 62 344 58 345 129 C344 196 43 198 43 130Z" fill="url(#small-saucepan-inner)" stroke="#213344" stroke-width="5"/>
+      <path d="M49 131Q57 77 251 84Q62 88 86 159Z" fill="#154660" opacity="0.45"/>
+      <path d="M274 109Q313 107 324 133Q308 121 274 118Z" fill="#fffdeb"/>
+      <ellipse cx="277" cy="135" rx="10" ry="11" fill="#d6edf0" stroke="#213344" stroke-width="4"/>
+      <ellipse cx="310" cy="126" rx="9" ry="10" fill="#d6edf0" stroke="#213344" stroke-width="4"/>
+    </g>
+    <!-- Example for small-saucepan-contents in viewBox coordinates: <ellipse cx="194" cy="162" rx="143" ry="54" fill="#d590e5" stroke="#213344" stroke-width="4"/> -->
+    <g id="small-saucepan-contents" clip-path="url(#small-saucepan-interior)"/>
+    <!-- Example for small-saucepan-raised: <path d="M51 139 Q115.35 92 152 26 Q194 1 242 28 L337 141 v130 h-286Z" fill="#ffb947" stroke="#213344" stroke-width="6"/> -->
+    <g id="small-saucepan-raised" clip-path="url(#small-saucepan-front-cutoff)"/>
+    <g id="small-saucepan-front">
+      <path d="M34 138L45 296C47 374 342 367 344 291L355 138Q235 219 34 138Z" fill="url(#small-saucepan-enamel)" stroke="#213344" stroke-width="8"/>
+      <path d="M40 160C105 236 316 198 350 154C325 229 90 244 40 160Z" fill="#154765" opacity="0.34"/>
+      <path d="M328 184L308 287Q283 343 101 338C185 367 343 338 340 292L350 161Z" fill="#155974" opacity="0.4"/>
+      <path d="M55 184Q68 200 86 206L92 316Q67 308 66 280Z" fill="#c6ffdf" opacity="0.56"/>
+      <path d="M97 260Q112 254 115 274L118 298Q113 314 101 303Z M102 318Q113 311 119 323Q117 335 102 326Z" fill="#fffdeb"/>
+      <path d="M45 210Q60 239 88 230Q107 256 141 243Q178 271 209 246Q245 264 275 235Q305 247 342 201" stroke="#fff6cc" stroke-width="9" fill="none"/>
+      <path d="M345 129 C344 196 43 198 43 130 L29 130C29 223 359 220 359 129Z" fill="url(#small-saucepan-lip)" stroke="#213344" stroke-width="5"/>
+      <path d="M29 130C29 223 359 220 359 129" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M48 154Q90 185 176 187Q93 191 48 154Z" fill="#fffdeb"/>
+    </g>
+  </g>
+</svg>

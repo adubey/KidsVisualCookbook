@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="vanilla-extract-title vanilla-extract-description">
+  <title id="vanilla-extract-title">Vanilla extract</title>
+  <desc id="vanilla-extract-description">A short amber bottle with a cream vanilla blossom and two curved brown pods.</desc>
+  <defs>
+    <linearGradient id="vanilla-extract-amber" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#c96421"/>
+      <stop offset="0.50" stop-color="#8c3d1b"/>
+      <stop offset="1.00" stop-color="#391d29"/>
+    </linearGradient>
+    <linearGradient id="vanilla-extract-cap" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#62788a"/>
+      <stop offset="0.50" stop-color="#304055"/>
+      <stop offset="1.00" stop-color="#172237"/>
+    </linearGradient>
+    <linearGradient id="vanilla-extract-label" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffdb7f"/>
+      <stop offset="0.50" stop-color="#ffb64a"/>
+      <stop offset="1.00" stop-color="#d47331"/>
+    </linearGradient>
+    <linearGradient id="vanilla-extract-petal" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffffef"/>
+      <stop offset="1.00" stop-color="#fff4b5"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="vanilla-extract-shadow">
+      <g transform="translate(281 436) scale(1.065 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M165 95L307 96V123C311 146 369 139 370 206L367 400Q365 441 241 441Q104 442 104 401L105 200C105 149 162 141 165 123Z" fill="url(#vanilla-extract-amber)" stroke="#213344" stroke-width="8"/>
+    <path d="M118 201Q119 161 174 144Q135 175 145 205L142 396Q144 411 177 422Q115 415 116 397Z" fill="#ffbb58" opacity="0.57"/>
+    <path d="M128 188Q133 174 148 167L138 193Q125 202 128 188Z" fill="#fffdeb"/>
+    <path d="M106 213Q231 242 369 213L367 371Q241 402 105 370Z" fill="url(#vanilla-extract-label)" stroke="#213344" stroke-width="5"/>
+    <path d="M113 231Q216 254 359 230L359 238Q224 264 113 239Z M113 353Q222 378 359 353V362Q229 386 113 361Z" fill="#cd733d"/>
+    <path d="M156 105L155 47Q155 25 232 27Q316 26 316 45V106Q234 127 156 105Z" fill="url(#vanilla-extract-cap)" stroke="#213344" stroke-width="8"/>
+    <ellipse cx="236" cy="46" rx="79" ry="17" fill="#607689" stroke="#213344" stroke-width="5"/>
+    <path d="M176 44Q200 32 257 36L181 49Z" fill="#fffdeb"/>
+    <path d="M171 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M190 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M209 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M228 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M247 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M266 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M285 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M304 70v27" fill="none" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(234 302) scale(.72)">
+      <g transform="rotate(0)">
+        <path d="M0 0C-82-72-3-132 20-79Q33-38 0 0Z" fill="url(#vanilla-extract-petal)" stroke="#213344" stroke-width="5"/>
+        <path d="M0-12Q-17-48-7-73Z" fill="#f4ad48"/>
+      </g>
+      <g transform="rotate(72)">
+        <path d="M0 0C-82-72-3-132 20-79Q33-38 0 0Z" fill="url(#vanilla-extract-petal)" stroke="#213344" stroke-width="5"/>
+        <path d="M0-12Q-17-48-7-73Z" fill="#f4ad48"/>
+      </g>
+      <g transform="rotate(144)">
+        <path d="M0 0C-82-72-3-132 20-79Q33-38 0 0Z" fill="url(#vanilla-extract-petal)" stroke="#213344" stroke-width="5"/>
+        <path d="M0-12Q-17-48-7-73Z" fill="#f4ad48"/>
+      </g>
+      <g transform="rotate(216)">
+        <path d="M0 0C-82-72-3-132 20-79Q33-38 0 0Z" fill="url(#vanilla-extract-petal)" stroke="#213344" stroke-width="5"/>
+        <path d="M0-12Q-17-48-7-73Z" fill="#f4ad48"/>
+      </g>
+      <g transform="rotate(288)">
+        <path d="M0 0C-82-72-3-132 20-79Q33-38 0 0Z" fill="url(#vanilla-extract-petal)" stroke="#213344" stroke-width="5"/>
+        <path d="M0-12Q-17-48-7-73Z" fill="#f4ad48"/>
+      </g>
+      <ellipse cx="0" cy="0" rx="26" ry="23" fill="#ffad26" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-5" cy="-6" rx="10" ry="7" fill="#fffdeb"/>
+    </g>
+    <path d="M321 424Q413 385 466 207Q475 191 484 206Q450 411 333 446Q310 447 321 424Z" fill="#82462e" stroke="#213344" stroke-width="7"/>
+    <path d="M301 431Q436 388 499 296Q509 287 514 305Q439 428 317 451Q293 451 301 431Z" fill="#9d5835" stroke="#213344" stroke-width="7"/>
+    <path d="M348 410Q421 358 461 244Q418 372 348 410Z M333 434Q430 399 485 330Q451 394 333 434Z" fill="#ffbb66"/>
+  </g>
+</svg>

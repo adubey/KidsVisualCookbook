@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="365" viewBox="0 0 560 365" role="img" aria-labelledby="strainer-title strainer-description">
+  <title id="strainer-title">Strainer</title>
+  <desc id="strainer-description">A fine metal mesh basket with a teal handle and a small support loop opposite it.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="strainer-contents" clip="strainer-interior" purpose="level fill"/>
+      <slot idref="strainer-raised" clip="strainer-front-cutoff" purpose="heap or utensil"/>
+      <ellipse cx="222" cy="168" rx="137" ry="49" purpose="suggested surface"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="strainer-enamel" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#85ebd5"/>
+      <stop offset="0.50" stop-color="#22c8bd"/>
+      <stop offset="1.00" stop-color="#0e8290"/>
+    </linearGradient>
+    <linearGradient id="strainer-inner" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#136079"/>
+      <stop offset="0.50" stop-color="#4dcac2"/>
+      <stop offset="1.00" stop-color="#c7f9dd"/>
+    </linearGradient>
+    <linearGradient id="strainer-lip" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fffbd7"/>
+      <stop offset="0.50" stop-color="#bbf8db"/>
+      <stop offset="1.00" stop-color="#5acfc1"/>
+    </linearGradient>
+    <linearGradient id="strainer-silver" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffffeb"/>
+      <stop offset="0.50" stop-color="#bbd8e3"/>
+      <stop offset="1.00" stop-color="#6f96af"/>
+    </linearGradient>
+    <clipPath id="strainer-mesh">
+      <path d="M71 146C76 382 371 378 376 146C361 225 84 223 71 146Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="strainer-interior" clipPathUnits="userSpaceOnUse">
+      <path d="M82 145 C83 79 361 78 363 145 C361 214 84 211 82 145Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="strainer-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M82 145 V0 H363 V145 C361 214 84 211 82 145Z" fill="#213344"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="strainer-shadow">
+      <g transform="translate(254 326) scale(0.725 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g id="strainer-back">
+      <g transform="translate(74 15) scale(.86)">
+        <path d="M312 161L468 57L498 99L331 199Z" fill="#93b4c4" stroke="#213344" stroke-width="7"/>
+        <path d="M367 114L489 28C535 3 560 59 522 82L398 157Q374 157 367 114Z" fill="url(#strainer-enamel)" stroke="#213344" stroke-width="8"/>
+        <path d="M379 116L493 37Q512 27 523 41Q506 35 491 49L382 124Z" fill="#fffdeb"/>
+        <ellipse cx="506" cy="56" rx="13" ry="11" fill="#fffdeb" stroke="#213344" stroke-width="5"/>
+      </g>
+      <path d="M78 140C-19 145 20 227 93 194L89 178C40 204 14 155 81 156Z" fill="url(#strainer-silver)" stroke="#213344" stroke-width="6"/>
+      <path d="M71 146C76 382 371 378 376 146C361 225 84 223 71 146Z" fill="url(#strainer-silver)" opacity="0.36"/>
+      <path d="M66 145C62 56 381 53 379 145C378 237 67 237 66 145Z" fill="url(#strainer-silver)" stroke="#213344" stroke-width="8"/>
+      <path d="M82 145 C83 79 361 78 363 145 C361 214 84 211 82 145Z" fill="#d8eaed" stroke="#213344" stroke-width="5"/>
+      <g clip-path="url(#strainer-interior)" opacity=".55">
+        <path d="M20 80l80 130M20 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M43 80l80 130M43 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M66 80l80 130M66 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M89 80l80 130M89 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M112 80l80 130M112 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M135 80l80 130M135 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M158 80l80 130M158 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M181 80l80 130M181 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M204 80l80 130M204 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M227 80l80 130M227 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M250 80l80 130M250 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M273 80l80 130M273 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M296 80l80 130M296 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M319 80l80 130M319 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M342 80l80 130M342 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M365 80l80 130M365 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M388 80l80 130M388 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M411 80l80 130M411 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+        <path d="M434 80l80 130M434 80l-80 130" fill="none" stroke="#213344" stroke-width="3"/>
+      </g>
+    </g>
+    <!-- Example for strainer-contents in viewBox coordinates: <ellipse cx="222" cy="168" rx="137" ry="49" fill="#d590e5" stroke="#213344" stroke-width="4"/> -->
+    <g id="strainer-contents" clip-path="url(#strainer-interior)"/>
+    <!-- Example for strainer-raised: <path d="M85 154 Q146.64999999999998 107 180 26 Q222 1 270 28 L359 156 v130 h-274Z" fill="#ffb947" stroke="#213344" stroke-width="6"/> -->
+    <g id="strainer-raised" clip-path="url(#strainer-front-cutoff)"/>
+    <g id="strainer-front">
+      <g clip-path="url(#strainer-mesh)" opacity=".82">
+        <path d="M-50 175q26 94 151 174M495 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M-24 175q26 94 151 174M469 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M2 175q26 94 151 174M443 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M28 175q26 94 151 174M417 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M54 175q26 94 151 174M391 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M80 175q26 94 151 174M365 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M106 175q26 94 151 174M339 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M132 175q26 94 151 174M313 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M158 175q26 94 151 174M287 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M184 175q26 94 151 174M261 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M210 175q26 94 151 174M235 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M236 175q26 94 151 174M209 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M262 175q26 94 151 174M183 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M288 175q26 94 151 174M157 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M314 175q26 94 151 174M131 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M340 175q26 94 151 174M105 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+        <path d="M366 175q26 94 151 174M79 175q-26 94-151 174" fill="none" stroke="#213344" stroke-width="3.6"/>
+      </g>
+      <path d="M71 146C76 382 371 378 376 146" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M86 196Q113 316 239 315Q116 323 86 196Z" fill="#fdfcec"/>
+      <path d="M363 145 C361 214 84 211 82 145 L66 145C67 237 378 237 379 145Z" fill="url(#strainer-silver)" stroke="#213344" stroke-width="5"/>
+      <path d="M66 145C67 237 378 237 379 145" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M88 172Q135 204 239 204Q135 211 88 172Z" fill="#fffdeb"/>
+    </g>
+  </g>
+</svg>

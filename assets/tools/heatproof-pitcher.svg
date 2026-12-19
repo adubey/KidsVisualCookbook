@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="heatproof-pitcher-title heatproof-pitcher-description">
+  <title id="heatproof-pitcher-title">Heatproof pitcher</title>
+  <desc id="heatproof-pitcher-description">A broad clear pitcher with a pointed pouring spout, a thick glass base and a mint loop handle.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="heatproof-pitcher-contents" clip="heatproof-pitcher-interior" purpose="level fill"/>
+      <slot idref="heatproof-pitcher-raised" clip="heatproof-pitcher-front-cutoff" purpose="heap or utensil"/>
+      <ellipse cx="243" cy="244" rx="194" ry="39" purpose="suggested surface"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="heatproof-pitcher-glass" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#f1ffff"/>
+      <stop offset="0.50" stop-color="#9fe6f4"/>
+      <stop offset="1.00" stop-color="#519eba"/>
+    </linearGradient>
+    <linearGradient id="heatproof-pitcher-handle" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#a0f7dd"/>
+      <stop offset="0.50" stop-color="#29bfb8"/>
+      <stop offset="1.00" stop-color="#117687"/>
+    </linearGradient>
+    <clipPath id="heatproof-pitcher-interior" clipPathUnits="userSpaceOnUse">
+      <path d="M53 80 Q65 70 122 69C184 18 394 29 395 96 C377 211 449 332 399 405C372 449 126 448 104 405C62 342 149 144 53 80Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="heatproof-pitcher-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M53 80 V0 H395 V96 C390 148 143 163 110 102Q80 84 53 80Z" fill="#213344"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="heatproof-pitcher-shadow">
+      <g transform="translate(281 442) scale(1.000 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g id="heatproof-pitcher-back">
+      <path d="M375 159C555 36 595 324 399 370L391 324C504 284 517 125 388 209Z" fill="url(#heatproof-pitcher-handle)" stroke="#213344" stroke-width="8"/>
+      <path d="M412 151C534 86 552 260 433 339C537 255 521 105 415 165Z" fill="#fffdeb"/>
+      <path d="M53 80L395 96 C377 211 449 332 399 405C372 449 126 448 104 405C62 342 149 144 53 80Z" fill="url(#heatproof-pitcher-glass)" opacity="0.29"/>
+      <path d="M44 74Q44 57 118 57C189 4 415 17 408 96" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M53 80 Q65 70 122 69C184 18 394 29 395 96 C390 148 143 163 110 102Q80 84 53 80Z" fill="url(#heatproof-pitcher-glass)" stroke="#213344" stroke-width="5" opacity="0.74"/>
+      <ellipse cx="252" cy="410" rx="150" ry="41" fill="#9ad5e1" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="252" cy="403" rx="135" ry="30" fill="#d6f4f2" stroke="#213344" stroke-width="4"/>
+    </g>
+    <!-- Example for heatproof-pitcher-contents in viewBox coordinates: <path d="M49 244h388V480H49Z" fill="#9750ba"/><ellipse cx="243" cy="244" rx="194" ry="39" fill="#d590e5" stroke="#213344" stroke-width="4"/> -->
+    <g id="heatproof-pitcher-contents" clip-path="url(#heatproof-pitcher-interior)"/>
+    <!-- Example for heatproof-pitcher-raised: <path d="M49 89 Q136.3 42 201 26 Q243 1 291 28 L437 91 v130 h-388Z" fill="#ffb947" stroke="#213344" stroke-width="6"/> -->
+    <g id="heatproof-pitcher-raised" clip-path="url(#heatproof-pitcher-front-cutoff)"/>
+    <g id="heatproof-pitcher-front">
+      <path d="M395 96 C377 211 449 332 399 405C372 449 126 448 104 405C62 342 149 144 53 80" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M53 80L395 96 C377 211 449 332 399 405C372 449 126 448 104 405C62 342 149 144 53 80Z" fill="url(#heatproof-pitcher-glass)" opacity="0.14"/>
+      <path d="M340 148Q403 390 315 431Q437 420 407 310Q379 193 390 117Z" fill="#216688" opacity="0.23"/>
+      <path d="M132 139L165 149C174 235 130 307 145 348Q136 366 120 350C114 275 151 212 132 139Z M129 375Q144 361 155 381Q164 406 198 415Q148 413 129 375Z M177 186Q190 205 164 287Z" fill="#fffdeb" opacity="0.92"/>
+      <path d="M395 96 C390 148 143 163 110 102Q80 84 53 80 L44 74Q88 90 100 113C141 179 408 160 408 96Z" fill="#bbf6f1" stroke="#213344" stroke-width="5"/>
+      <path d="M44 74Q88 90 100 113C141 179 408 160 408 96" fill="none" stroke="#213344" stroke-width="8"/>
+      <path d="M115 115Q168 145 252 145Q171 153 115 115Z" fill="#fffdeb"/>
+    </g>
+  </g>
+</svg>

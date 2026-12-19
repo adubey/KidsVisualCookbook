@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="530" viewBox="0 0 560 530" role="img" aria-labelledby="gallon-freezer-bag-title gallon-freezer-bag-description">
+  <title id="gallon-freezer-bag-title">Gallon-size freezer bag</title>
+  <desc id="gallon-freezer-bag-description">An open gallon-size transparent freezer bag with a green double zipper and folded bottom corners.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="gallon-freezer-bag-contents" clip="gallon-freezer-bag-interior" purpose="level fill"/>
+      <slot idref="gallon-freezer-bag-raised" clip="gallon-freezer-bag-front-cutoff" purpose="heap or utensil"/>
+      <ellipse cx="278" cy="280" rx="244" ry="24" purpose="suggested surface"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="gallon-freezer-bag-glass" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#f1ffff"/>
+      <stop offset="0.50" stop-color="#9fe6f4"/>
+      <stop offset="1.00" stop-color="#519eba"/>
+    </linearGradient>
+    <linearGradient id="gallon-freezer-bag-jade" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#adffcf"/>
+      <stop offset="0.50" stop-color="#31c8a7"/>
+      <stop offset="1.00" stop-color="#137981"/>
+    </linearGradient>
+    <clipPath id="gallon-freezer-bag-interior" clipPathUnits="userSpaceOnUse">
+      <path d="M48 83 Q278 14 509 83 Q488 177 518 408L521 468Q518 482 486 475Q278 490 71 475Q38 483 36 469L39 408Q64 183 48 83Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="gallon-freezer-bag-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M48 83 V0 H509 V83 Q278 150 48 83Z" fill="#213344"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="gallon-freezer-bag-shadow">
+      <g transform="translate(296 478) scale(1.260 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g id="gallon-freezer-bag-back">
+      <g id="gallon-freezer-bag-open-back">
+        <path d="M48 83l-6-30Q278 -11 516 53L509 83Q278 14 48 83Z" fill="url(#gallon-freezer-bag-jade)" stroke="#213344" stroke-width="7"/>
+      </g>
+      <path d="M48 83H509 Q488 177 518 408L521 468Q518 482 486 475Q278 490 71 475Q38 483 36 469L39 408Q64 183 48 83Z" fill="#95dcf1" opacity="0.33"/>
+      <g id="gallon-freezer-bag-open-mouth">
+        <path d="M48 83 Q278 14 509 83" fill="none" stroke="#213344" stroke-width="5"/>
+        <path d="M58 59Q278 2 487 62Q278 13 58 67Z" fill="#fffdeb"/>
+      </g>
+    </g>
+    <!-- Example for gallon-freezer-bag-contents in viewBox coordinates: <path d="M34 280h488V530H34Z" fill="#9750ba"/><ellipse cx="278" cy="280" rx="244" ry="24" fill="#d590e5" stroke="#213344" stroke-width="4"/> -->
+    <g id="gallon-freezer-bag-contents" clip-path="url(#gallon-freezer-bag-interior)"/>
+    <!-- Example for gallon-freezer-bag-raised: <path d="M34 92 Q143.79999999999998 45 236 26 Q278 1 326 28 L522 94 v130 h-488Z" fill="#ffb947" stroke="#213344" stroke-width="6"/> -->
+    <g id="gallon-freezer-bag-raised" clip-path="url(#gallon-freezer-bag-front-cutoff)"/>
+    <g id="gallon-freezer-bag-front">
+      <path d="M509 83 Q488 177 518 408L521 468Q518 482 486 475Q278 490 71 475Q38 483 36 469L39 408Q64 183 48 83" fill="none" stroke="#213344" stroke-width="7"/>
+      <path d="M48 83H509 Q488 177 518 408L521 468Q518 482 486 475Q278 490 71 475Q38 483 36 469L39 408Q64 183 48 83Z" fill="url(#gallon-freezer-bag-glass)" opacity="0.18"/>
+      <path d="M495 118Q470 336 506 461Q278 482 48 466L91 442Q278 465 455 441Q445 365 495 118Z" fill="#31759e" opacity="0.23"/>
+      <path d="M48 464l57-46M509 464l-54-46" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M72 139q27 4 23 23l-26 99q-13 6-12-10Z M58 272q16-11 14 10q-14 32-17 8Z M468 147l-29 71 9-57Z" fill="#fffdeb" opacity="0.89"/>
+      <path d="M509 83 Q278 150 48 83l-4-29Q278 116 515 54Z" fill="url(#gallon-freezer-bag-jade)" stroke="#213344" stroke-width="6"/>
+      <path d="M48 83q230 67 461 0l-4 22Q278 175 51 105Z" fill="url(#gallon-freezer-bag-jade)" stroke="#213344" stroke-width="6"/>
+      <path d="M60 67Q278 122 495 66Q278 133 60 74Z" fill="#fffdeb"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="530" viewBox="0 0 560 530" role="img" aria-labelledby="pint-freezer-bag-title pint-freezer-bag-description">
+  <title id="pint-freezer-bag-title">Pint-size freezer bag</title>
+  <desc id="pint-freezer-bag-description">An open pint-size transparent freezer bag with a coral double zipper and folded bottom corners.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="pint-freezer-bag-contents" clip="pint-freezer-bag-interior" purpose="level fill"/>
+      <slot idref="pint-freezer-bag-raised" clip="pint-freezer-bag-front-cutoff" purpose="heap or utensil"/>
+      <ellipse cx="278" cy="274" rx="173" ry="24" purpose="suggested surface"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="pint-freezer-bag-glass" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#f1ffff"/>
+      <stop offset="0.50" stop-color="#9fe6f4"/>
+      <stop offset="1.00" stop-color="#519eba"/>
+    </linearGradient>
+    <linearGradient id="pint-freezer-bag-berry" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffbe9e"/>
+      <stop offset="0.50" stop-color="#ff7864"/>
+      <stop offset="1.00" stop-color="#cb405a"/>
+    </linearGradient>
+    <clipPath id="pint-freezer-bag-interior" clipPathUnits="userSpaceOnUse">
+      <path d="M119 149 Q278 80 438 149 Q417 243 447 329L450 389Q447 403 415 396Q278 411 142 396Q109 404 107 390L110 329Q135 249 119 149Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="pint-freezer-bag-front-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M119 149 V0 H438 V149 Q278 216 119 149Z" fill="#213344"/>
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="pint-freezer-bag-shadow">
+      <g transform="translate(296 399) scale(0.905 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <g id="pint-freezer-bag-back">
+      <g id="pint-freezer-bag-open-back">
+        <path d="M119 149l-6-30Q278 55 445 119L438 149Q278 80 119 149Z" fill="url(#pint-freezer-bag-berry)" stroke="#213344" stroke-width="7"/>
+      </g>
+      <path d="M119 149H438 Q417 243 447 329L450 389Q447 403 415 396Q278 411 142 396Q109 404 107 390L110 329Q135 249 119 149Z" fill="#95dcf1" opacity="0.33"/>
+      <g id="pint-freezer-bag-open-mouth">
+        <path d="M119 149 Q278 80 438 149" fill="none" stroke="#213344" stroke-width="5"/>
+        <path d="M129 125Q278 68 416 128Q278 79 129 133Z" fill="#fffdeb"/>
+      </g>
+    </g>
+    <!-- Example for pint-freezer-bag-contents in viewBox coordinates: <path d="M105 274h346V530H105Z" fill="#9750ba"/><ellipse cx="278" cy="274" rx="173" ry="24" fill="#d590e5" stroke="#213344" stroke-width="4"/> -->
+    <g id="pint-freezer-bag-contents" clip-path="url(#pint-freezer-bag-interior)"/>
+    <!-- Example for pint-freezer-bag-raised: <path d="M105 158 Q182.85 111 236 26 Q278 1 326 28 L451 160 v130 h-346Z" fill="#ffb947" stroke="#213344" stroke-width="6"/> -->
+    <g id="pint-freezer-bag-raised" clip-path="url(#pint-freezer-bag-front-cutoff)"/>
+    <g id="pint-freezer-bag-front">
+      <path d="M438 149 Q417 243 447 329L450 389Q447 403 415 396Q278 411 142 396Q109 404 107 390L110 329Q135 249 119 149" fill="none" stroke="#213344" stroke-width="7"/>
+      <path d="M119 149H438 Q417 243 447 329L450 389Q447 403 415 396Q278 411 142 396Q109 404 107 390L110 329Q135 249 119 149Z" fill="url(#pint-freezer-bag-glass)" opacity="0.18"/>
+      <path d="M424 184Q399 257 435 382Q278 403 119 387L162 363Q278 386 384 362Q374 286 424 184Z" fill="#31759e" opacity="0.23"/>
+      <path d="M119 385l57-46M438 385l-54-46" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M143 205q27 4 23 23l-26 99q-13 6-12-10Z M129 338q16-11 14 10q-14 32-17 8Z M397 213l-29 71 9-57Z" fill="#fffdeb" opacity="0.89"/>
+      <path d="M438 149 Q278 216 119 149l-4-29Q278 182 444 120Z" fill="url(#pint-freezer-bag-berry)" stroke="#213344" stroke-width="6"/>
+      <path d="M119 149q159 67 319 0l-4 22Q278 241 122 171Z" fill="url(#pint-freezer-bag-berry)" stroke="#213344" stroke-width="6"/>
+      <path d="M131 133Q278 188 424 132Q278 199 131 140Z" fill="#fffdeb"/>
+    </g>
+  </g>
+</svg>

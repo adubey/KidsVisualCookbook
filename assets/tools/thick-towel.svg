@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="428" viewBox="0 0 560 428" role="img" aria-labelledby="thick-towel-title thick-towel-description">
+  <title id="thick-towel-title">Thick towel</title>
+  <desc id="thick-towel-description">A fluffy golden towel folded in thick layers with cream and coral stripes across the hem.</desc>
+  <defs>
+    <linearGradient id="thick-towel-cloth" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fff099"/>
+      <stop offset="0.50" stop-color="#ffc440"/>
+      <stop offset="1.00" stop-color="#f68027"/>
+    </linearGradient>
+    <linearGradient id="thick-towel-fold" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffd967"/>
+      <stop offset="0.50" stop-color="#f79728"/>
+      <stop offset="1.00" stop-color="#c95026"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="thick-towel-shadow">
+      <g transform="translate(295 365) scale(1.075 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M64 203L442 135C518 137 540 224 491 264Q531 320 476 345L189 392Q144 400 112 366L56 307Q21 255 64 203Z" fill="url(#thick-towel-fold)" stroke="#213344" stroke-width="8"/>
+    <path d="M148 340Q184 352 210 342L492 288Q518 311 477 333L186 383Q135 381 148 340Z" fill="#ffcf5e" stroke="#213344" stroke-width="5"/>
+    <path d="M173 356L476 299Q518 301 470 318Q483 307 456 311Z" fill="#b54b24"/>
+    <path d="M49 237Q8 170 74 126L334 43Q372 23 399 56L494 153Q542 210 485 254L193 318Q151 337 124 306Z" fill="url(#thick-towel-cloth)" stroke="#213344" stroke-width="8"/>
+    <path d="M63 233Q43 160 116 129L367 52Q276 72 73 136Q30 162 63 233Z" fill="#fffdeb"/>
+    <path d="M108 277C72 203 132 175 171 166L421 90L444 111L174 188Q114 206 131 299Z" fill="#fffdeb"/>
+    <path d="M139 306Q119 220 185 203L455 123L469 137L193 216Q138 234 157 312Z" fill="#ed6440"/>
+    <path d="M157 321C115 253 178 221 206 216L474 141Q548 183 490 251L193 318Z" fill="url(#thick-towel-fold)" opacity="0.8"/>
+    <path d="M160 324Q128 243 199 219L473 143M469 242Q510 222 481 195Q471 185 449 192L195 256Q166 269 189 287L453 226" fill="none" stroke="#213344" stroke-width="6"/>
+    <path d="M153 275Q150 243 196 226L430 161Q250 221 211 228Q169 239 153 275Z" fill="#fffdeb"/>
+    <path d="M212 270Q209 264 223 262L441 205Q465 202 471 214L453 214Z" fill="#b44624"/>
+    <path d="M83 234q6 1 7-7M76 221q5 1 6-6M199 136q6 4 12-4M223 133q6 2 9-6M335 105q8 4 13-4M345 90q7 3 10-4" fill="none" stroke="#213344" stroke-width="4"/>
+  </g>
+</svg>

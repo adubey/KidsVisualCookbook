@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="sugar-title sugar-description">
+  <title id="sugar-title">Sugar</title>
+  <desc id="sugar-description">A striped pink paper bag marked with sugar cubes beside a little mound of fine sugar.</desc>
+  <defs>
+    <linearGradient id="sugar-paper" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#ffb2ad"/>
+      <stop offset="0.50" stop-color="#f66d78"/>
+      <stop offset="1.00" stop-color="#bc3766"/>
+    </linearGradient>
+    <linearGradient id="sugar-white" x2=".86" y2=".62">
+      <stop offset="0.00" stop-color="#fffef2"/>
+      <stop offset="0.50" stop-color="#fffbea"/>
+      <stop offset="1.00" stop-color="#c4d7e9"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="sugar-shadow">
+      <g transform="translate(292 440) scale(1.120 1)">
+        <path d="M-200 1C-202-22 182-29 200-2C208 22-190 29-200 1Z" fill="#234759" opacity="0.14"/>
+        <path d="M-178 0C-188-16 97-21 116 0C126 15-158 18-178 0Z" fill="#234759" opacity="0.15"/>
+      </g>
+    </g>
+    <path d="M117 76L109 35Q247 20 387 38L379 82Q433 166 399 310L419 413Q263 452 76 421L94 324Q60 193 117 76Z" fill="url(#sugar-paper)" stroke="#213344" stroke-width="8"/>
+    <path d="M118 76Q190 67 378 81M96 324Q101 362 134 383M379 82Q360 103 350 123" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M368 99Q403 240 336 378L119 416Q223 442 412 410L394 312Q424 194 379 90Z" fill="#662a64" opacity="0.26"/>
+    <path d="M96 161Q228 143 400 167Q411 230 394 310L398 332Q240 311 101 339Q81 240 96 161Z" fill="#fffdeb"/>
+    <path d="M105 144Q209 125 396 149L398 140Q246 113 106 134Z M105 350Q214 325 385 344L382 354Q213 336 107 360Z" fill="#ffe5ad"/>
+    <path d="M123 43Q250 30 363 45L126 54Z M135 87Q107 125 112 234Q120 138 155 88Z" fill="#fffdeb"/>
+    <g transform="translate(186 250) rotate(-9) scale(0.91)">
+      <path d="M-49-29Q-49-35-43-37L7-52Q11-54 18-50L47-33Q52-30 51-19L47 27Q46 33 40 35L-9 51Q-15 53-21 48L-48 27Z" fill="#fff3ce" stroke="#213344" stroke-width="7"/>
+      <path d="M-13-9L48-28L44 30L-12 48Z" fill="#2b629a" opacity="0.24"/>
+      <path d="M-45-31L-13-9L47-29L13-49Z" fill="#fffdeb" opacity="0.8"/>
+      <path d="M-47-32L-13-9L48-29M-13-9V48" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M-38-13L-36 11Q-33 20-31 11L-30-9Z" fill="#fffdeb"/>
+    </g>
+    <g transform="translate(269 246) rotate(8) scale(0.98)">
+      <path d="M-49-29Q-49-35-43-37L7-52Q11-54 18-50L47-33Q52-30 51-19L47 27Q46 33 40 35L-9 51Q-15 53-21 48L-48 27Z" fill="#fff3ce" stroke="#213344" stroke-width="7"/>
+      <path d="M-13-9L48-28L44 30L-12 48Z" fill="#2b629a" opacity="0.24"/>
+      <path d="M-45-31L-13-9L47-29L13-49Z" fill="#fffdeb" opacity="0.8"/>
+      <path d="M-47-32L-13-9L48-29M-13-9V48" fill="none" stroke="#213344" stroke-width="4"/>
+      <path d="M-38-13L-36 11Q-33 20-31 11L-30-9Z" fill="#fffdeb"/>
+    </g>
+    <path d="M251 421Q279 402 302 377Q341 322 385 356C427 377 428 396 481 418Q512 440 430 446Q288 455 251 436Q237 429 251 421Z" fill="url(#sugar-white)" stroke="#213344" stroke-width="7"/>
+    <path d="M256 428Q346 447 465 418Q475 416 485 430Q381 460 256 428Z" fill="#718ca8" opacity="0.25"/>
+    <ellipse cx="337" cy="372" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="350" cy="364" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="369" cy="380" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="380" cy="389" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="349" cy="395" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="407" cy="400" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="308" cy="402" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="327" cy="391" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="288" cy="413" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="377" cy="421" rx="4" ry="3" fill="#9a8879"/>
+    <ellipse cx="226" cy="441" rx="5" ry="4" fill="#fffdeb" stroke="#213344" stroke-width="3"/>
+    <ellipse cx="199" cy="435" rx="5" ry="4" fill="#fffdeb" stroke="#213344" stroke-width="3"/>
+    <ellipse cx="243" cy="451" rx="5" ry="4" fill="#fffdeb" stroke="#213344" stroke-width="3"/>
+    <ellipse cx="497" cy="405" rx="5" ry="4" fill="#fffdeb" stroke="#213344" stroke-width="3"/>
+    <ellipse cx="478" cy="396" rx="5" ry="4" fill="#fffdeb" stroke="#213344" stroke-width="3"/>
+  </g>
+</svg>
