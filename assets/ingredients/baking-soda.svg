@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="baking-soda-title baking-soda-description">
+  <title id="baking-soda-title">Baking soda</title>
+  <desc id="baking-soda-description">An orange cardboard box with a bubbling measuring spoon on the front.</desc>
+  <defs>
+    <linearGradient id="baking-soda-blue" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#96edff"/><stop offset=".52" stop-color="#4dabf3"/><stop offset="1" stop-color="#2758af"/>
+    </linearGradient>
+    <linearGradient id="baking-soda-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="baking-soda-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="baking-soda-shadow">
+      <ellipse cx="305" cy="432" rx="175" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="126.0" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M117 82 L329 39 L426 71 L421 384 L336 431 L116 407Z" fill="url(#baking-soda-gold)" stroke="#213344" stroke-width="8"/>
+    <path d="M335 112 L426 71 L421 384 L336 431Z" fill="#dc6d29" stroke="#213344" stroke-width="6"/>
+    <path d="M117 82 L329 39 L426 71 L335 112Z" fill="url(#baking-soda-cream)" stroke="#213344" stroke-width="6"/>
+    <path d="M149 75 L334 98 M137 120 L137 260" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <ellipse cx="225" cy="257" rx="91" ry="108" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <g transform="rotate(-19 228 272)">
+      <path d="M154 260 H228 L287 250 Q308 259 291 274 H235 Q195 344 154 260Z" fill="url(#baking-soda-blue)" stroke="#213344" stroke-width="6"/>
+    </g>
+    <ellipse cx="188" cy="235" rx="15" ry="15" fill="#94dbf6" stroke="#213344" stroke-width="5"/>
+    <ellipse cx="237" cy="205" rx="18" ry="18" fill="#94dbf6" stroke="#213344" stroke-width="5"/>
+    <ellipse cx="249" cy="242" rx="7" ry="7" fill="#94dbf6" stroke="#213344" stroke-width="4"/>
+  </g>
+</svg>

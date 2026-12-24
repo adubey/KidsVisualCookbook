@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="chickpeas-title chickpeas-description">
+  <title id="chickpeas-title">Chickpeas</title>
+  <desc id="chickpeas-description">A pull-tab can marked with round golden chickpeas.</desc>
+  <defs>
+    <linearGradient id="chickpeas-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="chickpeas-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="chickpeas-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="chickpeas-shadow">
+      <ellipse cx="305" cy="432" rx="186" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="133.92" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M123 86 Q277 44 423 86 L418 387 C416 450 128 443 124 388Z" fill="url(#chickpeas-teal)" stroke="#213344" stroke-width="8"/>
+    <path d="M125 361 Q259 421 418 363 L419 397 C391 446 162 439 124 399Z" fill="url(#chickpeas-steel)" stroke="#213344" stroke-width="6"/>
+    <path d="M114 60 Q275 12 431 61 L431 107 C422 160 137 159 114 105Z" fill="url(#chickpeas-steel)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="272" cy="63" rx="159" ry="39" fill="url(#chickpeas-steel)" stroke="#213344" stroke-width="7"/>
+    <path d="M148 56 Q199 32 332 41" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M147 139 Q134 170 143 314 Q157 284 165 148Z" fill="#fffde4"/>
+    <ellipse cx="276" cy="259" rx="101" ry="98" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(248 227) rotate(-15)">
+      <path d="M-37 6 C-40 -32 -13 -43 11 -30 L33 -43 L30 -19 Q53 28 5 39 Q-31 44 -37 6Z" fill="url(#chickpeas-gold)" stroke="#213344" stroke-width="5"/>
+      <path d="M-19 -7 Q-12 -22 2 -17" fill="none" stroke="#fffde4" stroke-width="7"/>
+      <path d="M8 -24 Q20 -15 16 -6" fill="none" stroke="#a85829" stroke-width="4"/>
+    </g>
+    <g transform="translate(315 249) rotate(25)">
+      <path d="M-37 6 C-40 -32 -13 -43 11 -30 L33 -43 L30 -19 Q53 28 5 39 Q-31 44 -37 6Z" fill="url(#chickpeas-gold)" stroke="#213344" stroke-width="5"/>
+      <path d="M-19 -7 Q-12 -22 2 -17" fill="none" stroke="#fffde4" stroke-width="7"/>
+      <path d="M8 -24 Q20 -15 16 -6" fill="none" stroke="#a85829" stroke-width="4"/>
+    </g>
+    <g transform="translate(252 302) rotate(45)">
+      <path d="M-37 6 C-40 -32 -13 -43 11 -30 L33 -43 L30 -19 Q53 28 5 39 Q-31 44 -37 6Z" fill="url(#chickpeas-gold)" stroke="#213344" stroke-width="5"/>
+      <path d="M-19 -7 Q-12 -22 2 -17" fill="none" stroke="#fffde4" stroke-width="7"/>
+      <path d="M8 -24 Q20 -15 16 -6" fill="none" stroke="#a85829" stroke-width="4"/>
+    </g>
+    <g transform="rotate(-8 275 63)">
+      <ellipse cx="275" cy="63" rx="58" ry="16" fill="url(#chickpeas-steel)" stroke="#213344" stroke-width="5"/>
+      <ellipse cx="291" cy="63" rx="22" ry="8" fill="#537394" stroke="#213344" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

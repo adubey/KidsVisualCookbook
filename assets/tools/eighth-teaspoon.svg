@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="164" viewBox="0 0 520 164"
+     role="img" aria-labelledby="eighth-teaspoon-title eighth-teaspoon-description">
+  <title id="eighth-teaspoon-title">⅛ tsp measuring spoon</title>
+  <desc id="eighth-teaspoon-description">A blue measuring spoon with an empty well and ⅛ tsp on its handle.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left" capacity="⅛ tsp">
+      <slot idref="eighth-teaspoon-contents" clip="eighth-teaspoon-opening" purpose="level measure"/>
+      <slot idref="eighth-teaspoon-pour" purpose="falling ingredient in upright coordinates"/>
+      <pose idref="eighth-teaspoon-pose" transform="rotate(-34 18 66)" viewBox="-24 -248 490 450" pivot="18 66"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="eighth-teaspoon-glaze" x1="12%" y1="0%" x2="64%" y2="100%">
+      <stop stop-color="#b2eaff"/><stop offset=".54" stop-color="#68c7ff"/><stop offset="1" stop-color="#3274bd"/>
+    </linearGradient>
+    <linearGradient id="eighth-teaspoon-rim" x1="20%" y1="0%" x2="76%" y2="100%">
+      <stop stop-color="#fff6c4"/><stop offset=".5" stop-color="#ffc6a9"/><stop offset="1" stop-color="#85cbed"/>
+    </linearGradient>
+    <linearGradient id="eighth-teaspoon-well" x1="25%" y1="8%" x2="70%" y2="93%">
+      <stop stop-color="#3274bd"/><stop offset=".56" stop-color="#85cbed"/><stop offset="1" stop-color="#ffebe1"/>
+    </linearGradient>
+    <clipPath id="eighth-teaspoon-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M32 66 C32 49 63 37 102 37 C140 36 172 50 173 65 C173 81 141 94 103 94 C65 95 33 83 32 66Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rotate just this group for pouring. See the pose and canvas in metadata. -->
+  <g id="eighth-teaspoon-pose">
+    <g id="eighth-teaspoon-handle" stroke="#213344" stroke-linejoin="round">
+      <path fill="url(#eighth-teaspoon-glaze)" fill-rule="evenodd" stroke-width="7"
+        d="M152 46 C237 44 266 24 391 22 Q439 21 465 24
+           C514 28 515 100 471 109 C423 118 304 108 239 99 Q182 91 154 94Z
+           M451 62 C451 45 478 45 478 62 C478 80 451 80 451 62Z"/>
+      <path fill="#235891" opacity=".6" stroke="none"
+        d="M164 79 C253 84 366 109 464 96 Q493 92 499 65 Q498 101 469 106 C396 116 231 92 164 90Z"/>
+      <path fill="#fffbdc" stroke="none"
+        d="M196 53 Q217 46 241 46 Q222 50 200 58Z M437 34 Q455 26 474 35 Q480 41 471 41 Q453 35 437 38Z"/>
+      <path d="M451 77 Q468 89 481 71 Q475 93 451 77Z" fill="#fff6c4" stroke="none"/>
+      <!-- Keep this size marking visible when pouring. -->
+      <g id="eighth-teaspoon-label" role="img" aria-label="⅛ tsp" transform="translate(325 62) scale(1.13 .94)">
+        <text x="-48" y="15" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#213344" stroke="none">⅛</text><path fill="none" stroke-width="7.5" stroke-linecap="round" d="M-16 -15 V7 Q-16 20 -4 15 M-25 -6 H-6 M24 -5 C17 -10 4 -8 5 -1 C6 6 25 1 24 10 C24 17 12 19 4 14 M37 -7 V25 M38 4 C38 -10 60 -13 60 4 C60 20 38 20 38 4"/>
+      </g>
+    </g>
+
+    <g id="eighth-teaspoon-back">
+      <path fill="url(#eighth-teaspoon-glaze)" stroke="#213344" stroke-width="7" d="M18 66 C21 119 52 144 103 144 C152 145 184 116 187 65"/>
+      <path fill="#235891" opacity=".58" d="M49 126 C107 151 166 118 175 78 L183 74 C176 133 109 162 49 126Z"/>
+      <path fill="#fffbdc" d="M34 96 Q38 94 44 99 Q51 109 60 115 C67 121 61 125 54 121 Q41 114 34 101Z M68 125 Q70 121 77 125 Q82 131 74 131 Q66 129 68 125"/>
+      <path fill="none" stroke="#235891" stroke-width="4" stroke-linecap="round" d="M132 128 l6 -4 M144 124 q6 -3 11 -10"/>
+      <path fill="url(#eighth-teaspoon-rim)" stroke="#213344" stroke-width="7" d="M18 66 C17 40 56 25 102 25 C149 24 187 41 187 65 C188 89 148 106 103 106 C55 107 19 91 18 66Z"/>
+      <g clip-path="url(#eighth-teaspoon-opening)">
+        <path fill="url(#eighth-teaspoon-well)" d="M32 66 C32 49 63 37 102 37 C140 36 172 50 173 65 C173 81 141 94 103 94 C65 95 33 83 32 66Z"/>
+        <path fill="#235891" opacity=".54" d="M22 31H180V62 C131 31 55 49 55 85 L26 89Z"/>
+        <path fill="#fff6c4" d="M142 55 Q148 51 152 58 Q157 65 151 70 Q143 74 143 68 Q143 61 142 55Z"/>
+      </g>
+      <path fill="#ffffed" d="M31 53 Q44 31 98 31 Q58 34 37 53 Q30 59 31 53"/>
+    </g>
+
+    <!-- Insert a solid rectangle covering the opening for a full, level measure. -->
+    <g id="eighth-teaspoon-contents" clip-path="url(#eighth-teaspoon-opening)"></g>
+    <g id="eighth-teaspoon-front" fill="none" stroke="#213344" stroke-width="4.5">
+      <path d="M32 66 C32 49 63 37 102 37 C140 36 172 50 173 65 C173 81 141 94 103 94 C65 95 33 83 32 66Z"/>
+    </g>
+  </g>
+  <!-- Add the falling ingredient here, starting at the lip (18, 66). -->
+  <g id="eighth-teaspoon-pour"></g>
+</svg>

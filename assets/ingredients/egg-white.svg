@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="egg-white-title egg-white-description">
+  <title id="egg-white-title">Egg white</title>
+  <desc id="egg-white-description">A single translucent egg white pooled below a cracked brown shell. No yolk.</desc>
+  <defs>
+    <linearGradient id="egg-white-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="egg-white-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="egg-white-shadow">
+      <ellipse cx="302" cy="395" rx="209" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="276" cy="392" rx="150.48" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M68 133 Q96 -8 270 61 Q347 90 357 154 L316 147 L302 199 L251 186 L210 232 L175 209 L125 238 Q52 196 68 133Z" fill="url(#egg-white-wood)" stroke="#213344" stroke-width="7"/>
+    <path d="M125 238 L175 209 L210 232 L251 186 L302 199 L316 147 L357 154 Q334 277 125 238Z" fill="url(#egg-white-cream)" stroke="#213344" stroke-width="6"/>
+    <path d="M100 126 Q118 81 178 76" fill="none" stroke="#fffde4" stroke-width="11"/>
+    <path d="M56 347 C52 302 126 307 164 280 C258 215 341 301 434 298 C530 300 545 386 427 405 C322 427 302 382 214 402 Q72 428 56 347Z" fill="#fff6ce" stroke="#213344" stroke-width="7"/>
+    <path d="M89 345 Q91 328 141 324 M380 326 L426 331" fill="none" stroke="#fffde4" stroke-width="11"/>
+    <ellipse cx="161" cy="344" rx="11" ry="7" fill="#fffde4"/>
+  </g>
+</svg>

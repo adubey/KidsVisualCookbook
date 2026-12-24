@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="egg-title egg-description">
+  <title id="egg-title">Egg</title>
+  <desc id="egg-description">One whole brown egg with a pale highlight and a few speckles.</desc>
+  <defs>
+    <linearGradient id="egg-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="egg-shadow">
+      <ellipse cx="305" cy="432" rx="150" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="108.0" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M274 36 C157 35 61 330 198 409 C287 462 423 403 420 279 C420 184 348 37 274 36Z" fill="url(#egg-wood)" stroke="#213344" stroke-width="8"/>
+    <path d="M154 326 C213 422 394 362 392 171 C488 413 224 522 154 326Z" fill="#233663" opacity=".19"/>
+    <path d="M207 136 C234 82 269 82 246 121 Q209 183 207 136Z" fill="#fffde4"/>
+    <ellipse cx="199" cy="176" rx="8" ry="11" fill="#fffde4"/>
+    <ellipse cx="335" cy="254" rx="5" ry="4" fill="#b97441"/>
+    <ellipse cx="352" cy="265" rx="5" ry="4" fill="#b97441"/>
+    <ellipse cx="321" cy="275" rx="5" ry="4" fill="#b97441"/>
+    <ellipse cx="340" cy="291" rx="5" ry="4" fill="#b97441"/>
+    <ellipse cx="292" cy="313" rx="5" ry="4" fill="#b97441"/>
+    <ellipse cx="301" cy="298" rx="5" ry="4" fill="#b97441"/>
+    <ellipse cx="182" cy="264" rx="5" ry="4" fill="#b97441"/>
+  </g>
+</svg>

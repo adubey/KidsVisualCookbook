@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="quick-oats-title quick-oats-description">
+  <title id="quick-oats-title">Quick oats</title>
+  <desc id="quick-oats-description">A tall blue canister with an oat stalk and flat oat flakes.</desc>
+  <defs>
+    <linearGradient id="quick-oats-blue" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#96edff"/><stop offset=".52" stop-color="#4dabf3"/><stop offset="1" stop-color="#2758af"/>
+    </linearGradient>
+    <linearGradient id="quick-oats-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="quick-oats-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="quick-oats-shadow">
+      <ellipse cx="305" cy="432" rx="186" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="133.92" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M123 86 Q277 44 423 86 L418 387 C416 450 128 443 124 388Z" fill="url(#quick-oats-blue)" stroke="#213344" stroke-width="8"/>
+    <path d="M125 361 Q259 421 418 363 L419 397 C391 446 162 439 124 399Z" fill="url(#quick-oats-steel)" stroke="#213344" stroke-width="6"/>
+    <path d="M114 60 Q275 12 431 61 L431 107 C422 160 137 159 114 105Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="272" cy="63" rx="159" ry="39" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="7"/>
+    <path d="M148 56 Q199 32 332 41" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M147 139 Q134 170 143 314 Q157 284 165 148Z" fill="#fffde4"/>
+    <ellipse cx="276" cy="259" rx="101" ry="98" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(275 261) rotate(16)">
+      <path d="M0 82 Q-2 30 0 -56" fill="none" stroke="#925123" stroke-width="6"/>
+      <path d="M0 -37 Q-32 -64 0 -94 Q31 -67 0 -37Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      <g transform="translate(0 -2) scale(-1 1)">
+        <path d="M0 0 Q-45 -3 -44 -43 Q-3 -36 0 0Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      </g>
+      <g transform="translate(0 31) scale(-1 1)">
+        <path d="M0 0 Q-45 -3 -44 -43 Q-3 -36 0 0Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      </g>
+      <g transform="translate(0 64) scale(-1 1)">
+        <path d="M0 0 Q-45 -3 -44 -43 Q-3 -36 0 0Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      </g>
+      <g transform="translate(0 -2) scale(1 1)">
+        <path d="M0 0 Q-45 -3 -44 -43 Q-3 -36 0 0Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      </g>
+      <g transform="translate(0 31) scale(1 1)">
+        <path d="M0 0 Q-45 -3 -44 -43 Q-3 -36 0 0Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      </g>
+      <g transform="translate(0 64) scale(1 1)">
+        <path d="M0 0 Q-45 -3 -44 -43 Q-3 -36 0 0Z" fill="url(#quick-oats-gold)" stroke="#213344" stroke-width="4"/>
+      </g>
+    </g>
+    <g transform="translate(394 389) rotate(-25)">
+      <ellipse cx="0" cy="0" rx="29" ry="17" fill="#ffe7b5" stroke="#213344" stroke-width="5"/>
+      <path d="M-14 2 L14 -3" fill="none" stroke="#c2874c" stroke-width="4"/>
+    </g>
+    <g transform="translate(435 413) rotate(30)">
+      <ellipse cx="0" cy="0" rx="29" ry="17" fill="#ffe7b5" stroke="#213344" stroke-width="5"/>
+      <path d="M-14 2 L14 -3" fill="none" stroke="#c2874c" stroke-width="4"/>
+    </g>
+    <g transform="translate(368 429) rotate(-8)">
+      <ellipse cx="0" cy="0" rx="29" ry="17" fill="#ffe7b5" stroke="#213344" stroke-width="5"/>
+      <path d="M-14 2 L14 -3" fill="none" stroke="#c2874c" stroke-width="4"/>
+    </g>
+    <g transform="translate(487 425) rotate(-19)">
+      <ellipse cx="0" cy="0" rx="29" ry="17" fill="#ffe7b5" stroke="#213344" stroke-width="5"/>
+      <path d="M-14 2 L14 -3" fill="none" stroke="#c2874c" stroke-width="4"/>
+    </g>
+    <g transform="translate(416 442) rotate(-15)">
+      <ellipse cx="0" cy="0" rx="29" ry="17" fill="#ffe7b5" stroke="#213344" stroke-width="5"/>
+      <path d="M-14 2 L14 -3" fill="none" stroke="#c2874c" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

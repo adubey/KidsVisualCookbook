@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="586" height="252" viewBox="0 0 586 252"
+     role="img" aria-labelledby="half-cup-scoop-title half-cup-scoop-description">
+  <title id="half-cup-scoop-title">½ cup measuring scoop</title>
+  <desc id="half-cup-scoop-description">A violet measuring scoop with an empty well and ½ cup on its handle.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left" capacity="½ cup">
+      <slot idref="half-cup-scoop-contents" clip="half-cup-scoop-opening" purpose="level measure"/>
+      <slot idref="half-cup-scoop-pour" purpose="falling ingredient in upright coordinates"/>
+      <pose idref="half-cup-scoop-pose" transform="rotate(-34 18 81)" viewBox="-24 -275 550 630" pivot="18 81"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <linearGradient id="half-cup-scoop-glaze" x1="12%" y1="0%" x2="64%" y2="100%">
+      <stop stop-color="#d4beff"/><stop offset=".54" stop-color="#a989ff"/><stop offset="1" stop-color="#6447ae"/>
+    </linearGradient>
+    <linearGradient id="half-cup-scoop-rim" x1="20%" y1="0%" x2="76%" y2="100%">
+      <stop stop-color="#fffacf"/><stop offset=".5" stop-color="#ffe6a6"/><stop offset="1" stop-color="#b59bef"/>
+    </linearGradient>
+    <linearGradient id="half-cup-scoop-well" x1="25%" y1="8%" x2="70%" y2="93%">
+      <stop stop-color="#6447ae"/><stop offset=".56" stop-color="#b59bef"/><stop offset="1" stop-color="#fff1cd"/>
+    </linearGradient>
+    <clipPath id="half-cup-scoop-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M33 81 C33 55 81 37 137 37 C195 36 240 55 241 80 C241 104 195 123 138 123 C79 124 34 106 33 81Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rotate just this group for pouring. See the pose and canvas in metadata. -->
+  <g id="half-cup-scoop-pose">
+    <g id="half-cup-scoop-handle" transform="translate(66 15)" stroke="#213344" stroke-linejoin="round">
+      <path fill="url(#half-cup-scoop-glaze)" fill-rule="evenodd" stroke-width="7"
+        d="M152 46 C237 44 266 24 391 22 Q439 21 465 24
+           C514 28 515 100 471 109 C423 118 304 108 239 99 Q182 91 154 94Z
+           M451 62 C451 45 478 45 478 62 C478 80 451 80 451 62Z"/>
+      <path fill="#4b3284" opacity=".6" stroke="none"
+        d="M164 79 C253 84 366 109 464 96 Q493 92 499 65 Q498 101 469 106 C396 116 231 92 164 90Z"/>
+      <path fill="#fffbdc" stroke="none"
+        d="M196 53 Q217 46 241 46 Q222 50 200 58Z M437 34 Q455 26 474 35 Q480 41 471 41 Q453 35 437 38Z"/>
+      <path d="M451 77 Q468 89 481 71 Q475 93 451 77Z" fill="#fffacf" stroke="none"/>
+      <!-- Keep this size marking visible when pouring. -->
+      <g id="half-cup-scoop-label" role="img" aria-label="½ cup" transform="translate(328 63) scale(1.06 .94)"><text x="0" y="16" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#213344" stroke="none" text-anchor="middle">½ cup</text></g>
+    </g>
+
+    <g id="half-cup-scoop-back">
+      <path fill="url(#half-cup-scoop-glaze)" stroke="#213344" stroke-width="7" d="M18 81 L23 184 C25 216 76 238 138 238 C202 238 249 218 252 184 L256 80"/>
+      <path fill="#4b3284" opacity=".58" d="M210 121 L243 96 L241 182 Q240 212 180 221 Q205 205 210 121Z"/>
+      <path fill="#fffbdc" d="M39 119 Q47 118 51 128 L57 174 Q53 185 46 176 Z M62 186 Q66 181 77 187 Q85 197 75 196 Q65 193 62 186"/>
+      <path fill="none" stroke="#4b3284" stroke-width="4" stroke-linecap="round" d="M181 212 l8 -5 M195 206 q12 -8 16 -14 M214 191 l5 -7"/>
+      <path fill="url(#half-cup-scoop-rim)" stroke="#213344" stroke-width="7" d="M18 81 C17 45 68 23 137 23 C199 21 256 45 256 80 C257 113 201 137 138 137 C70 138 19 117 18 81Z"/>
+      <g clip-path="url(#half-cup-scoop-opening)">
+        <path fill="url(#half-cup-scoop-well)" d="M33 81 C33 55 81 37 137 37 C195 36 240 55 241 80 C241 104 195 123 138 123 C79 124 34 106 33 81Z"/>
+        <path fill="#4b3284" opacity=".54" d="M24 32 H248 V80 C204 40 61 49 65 109 L22 107Z"/>
+        <path fill="#fffacf" d="M203 62 Q211 59 215 68 Q221 80 215 89 Q205 96 204 86 Q207 77 202 69Z M221 71 Q226 69 227 76 Q227 85 222 83Z"/>
+      </g>
+      <path fill="#ffffed" d="M33 64 Q51 34 126 30 Q68 37 41 64 Q32 71 33 64"/>
+    </g>
+
+    <!-- Insert a solid rectangle covering the opening for a full, level measure. -->
+    <g id="half-cup-scoop-contents" clip-path="url(#half-cup-scoop-opening)"></g>
+    <g id="half-cup-scoop-front" fill="none" stroke="#213344" stroke-width="4.5">
+      <path d="M33 81 C33 55 81 37 137 37 C195 36 240 55 241 80 C241 104 195 123 138 123 C79 124 34 106 33 81Z"/>
+    </g>
+  </g>
+  <!-- Add the falling ingredient here, starting at the lip (18, 81). -->
+  <g id="half-cup-scoop-pour"></g>
+</svg>

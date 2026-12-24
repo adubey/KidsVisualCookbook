@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="food-processor-title food-processor-description">
+  <title id="food-processor-title">Food processor</title>
+  <desc id="food-processor-description">A mini electric food processor with a clear work bowl, safety lid, curved blade and teal motor base.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="food-processor-contents" clip="food-processor-opening" purpose="Food below the back edge" examplePath="M112 233 Q245 196 400 233 V318 H112Z"/>
+      <slot idref="food-processor-raised" clip="food-processor-cutoff" purpose="Raised food behind the near edge" examplePath="M117 270 Q213 91 397 244 V320 H117Z"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <clipPath id="food-processor-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M117 159 H399 L387 293 Q247 331 134 294Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="food-processor-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M117 159 H399 L387 293 Q247 331 134 294Z" fill="#213344"/>
+    </clipPath>
+    <linearGradient id="food-processor-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="food-processor-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+    <linearGradient id="food-processor-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="food-processor-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="food-processor-back">
+      <g id="food-processor-shadow">
+        <ellipse cx="288" cy="430" rx="204" ry="24" fill="#234759" opacity=".13"/>
+        <ellipse cx="262" cy="427" rx="146.88" ry="15.12" fill="#234759" opacity=".15"/>
+      </g>
+      <path d="M376 159 C539 113 537 307 379 287 L379 250 Q491 263 448 196 L378 196Z" fill="url(#food-processor-steel)" stroke="#213344" stroke-width="8"/>
+      <path d="M112 140 H404 L393 311 H124Z" fill="#d7edf7" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="258" cy="284" rx="133" ry="36" fill="url(#food-processor-steel)" stroke="#213344" stroke-width="6"/>
+      <path d="M224 144 H285 V276 H224Z" fill="url(#food-processor-steel)" stroke="#213344" stroke-width="6"/>
+      <path d="M260 251 Q306 225 372 256 Q324 245 266 282 Q205 308 143 273 Q204 285 260 251Z" fill="url(#food-processor-cream)" stroke="#213344" stroke-width="5"/>
+    </g>
+    <!-- Example for the next group: <path d="M112 233 Q245 196 400 233 V318 H112Z" fill="#f5bc60"/> -->
+    <g id="food-processor-contents" clip-path="url(#food-processor-opening)"></g>
+    <!-- Example for the next group: <path d="M117 270 Q213 91 397 244 V320 H117Z" fill="#f5bc60"/> -->
+    <g id="food-processor-raised" clip-path="url(#food-processor-cutoff)"></g>
+    <g id="food-processor-front">
+      <path d="M134 294 Q247 331 387 294 L417 403 Q416 446 258 444 Q102 445 99 404Z" fill="url(#food-processor-teal)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="259" cy="375" rx="47" ry="41" fill="url(#food-processor-cream)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="259" cy="375" rx="32" ry="27" fill="url(#food-processor-red)" stroke="#213344" stroke-width="4"/>
+      <path d="M144 168 L172 168 L162 257 Q137 286 144 168Z" fill="#fffde4"/>
+      <g id="food-processor-lid">
+        <rect x="176" y="31" width="110" height="68" rx="14" fill="url(#food-processor-steel)" stroke="#213344" stroke-width="7"/>
+        <path d="M96 126 Q112 64 252 74 Q405 64 418 126 L418 156 Q265 175 96 156Z" fill="url(#food-processor-teal)" stroke="#213344" stroke-width="8"/>
+        <path d="M102 128 Q261 142 410 128" fill="none" stroke="#213344" stroke-width="6"/>
+        <path d="M132 112 Q156 91 219 93" fill="none" stroke="#fffde4" stroke-width="11"/>
+      </g>
+    </g>
+  </g>
+</svg>

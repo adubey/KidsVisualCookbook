@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="cream-of-tartar-title cream-of-tartar-description">
+  <title id="cream-of-tartar-title">Cream of tartar</title>
+  <desc id="cream-of-tartar-description">A purple-capped jar with a white swirl of whipped egg foam.</desc>
+  <defs>
+    <linearGradient id="cream-of-tartar-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="cream-of-tartar-purple" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#dabaff"/><stop offset=".52" stop-color="#936cf1"/><stop offset="1" stop-color="#493690"/>
+    </linearGradient>
+    <linearGradient id="cream-of-tartar-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="cream-of-tartar-shadow">
+      <ellipse cx="305" cy="432" rx="171" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="123.12" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M159 111 L159 149 Q126 169 127 197 L134 386 C129 446 412 443 411 388 L415 197 Q416 165 382 147 L379 110Z" fill="url(#cream-of-tartar-cream)" stroke="#213344" stroke-width="8"/>
+    <path d="M136 70 Q148 22 398 53 Q416 58 412 130 C380 163 145 149 135 125Z" fill="url(#cream-of-tartar-purple)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="273" cy="65" rx="137" ry="32" fill="url(#cream-of-tartar-purple)" stroke="#213344" stroke-width="7"/>
+    <path d="M165 59 Q201 41 318 46" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M167 101 v23 M190 101 v23 M213 101 v23 M236 101 v23 M259 101 v23 M282 101 v23 M305 101 v23 M328 101 v23 M351 101 v23 M374 101 v23" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M152 198 Q183 160 168 201 L162 354 Q139 389 152 198Z" fill="#fffde4"/>
+    <path d="M389 163 Q412 206 404 392 Q374 429 183 416 Q385 403 389 163Z" fill="#233663" opacity=".19"/>
+    <ellipse cx="277" cy="279" rx="97" ry="87" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <path d="M206 300 Q193 276 229 267 Q215 248 252 241 Q285 236 265 209 Q322 224 315 258 Q349 265 338 301 Q322 335 239 325Z" fill="url(#cream-of-tartar-steel)" stroke="#213344" stroke-width="5"/>
+    <path d="M229 267 Q287 267 315 258 M206 300 Q274 310 307 285" fill="none" stroke="#607d9a" stroke-width="5"/>
+  </g>
+</svg>

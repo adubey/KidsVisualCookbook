@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="blueberry-title blueberry-description">
+  <title id="blueberry-title">Blueberry</title>
+  <desc id="blueberry-description">A plump deep blue berry with a dark star-shaped crown.</desc>
+  <defs>
+    <linearGradient id="blueberry-berry" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#a2c5ff"/><stop offset=".52" stop-color="#586cce"/><stop offset="1" stop-color="#272761"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="blueberry-shadow">
+      <ellipse cx="301" cy="417" rx="165" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="275" cy="414" rx="118.8" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <ellipse cx="270" cy="239" rx="192" ry="182" fill="url(#blueberry-berry)" stroke="#213344" stroke-width="8"/>
+    <path d="M106 326 C286 442 466 256 392 109 C560 277 349 547 106 326Z" fill="#233663" opacity=".19"/>
+    <g transform="rotate(17 313 150)">
+      <ellipse cx="313" cy="150" rx="83" ry="66" fill="#495aac" stroke="#213344" stroke-width="5"/>
+      <path d="M247 118 L293 121 L320 92 L337 128 L387 137 L346 165 L351 201 L308 178 L265 195 L279 155Z" fill="#20234d" stroke="#213344" stroke-width="5"/>
+      <path d="M282 112 Q306 88 341 99" fill="none" stroke="#b6cfff" stroke-width="6"/>
+    </g>
+    <path d="M138 185 Q161 117 227 111 Q243 116 223 131 Q185 152 164 192 Q141 212 138 185Z" fill="#fffde4"/>
+    <ellipse cx="135" cy="224" rx="10" ry="14" fill="#d7e6ff"/>
+  </g>
+</svg>

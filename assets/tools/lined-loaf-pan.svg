@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="lined-loaf-pan-title lined-loaf-pan-description">
+  <title id="lined-loaf-pan-title">Lined loaf pan</title>
+  <desc id="lined-loaf-pan-description">A deep teal loaf pan with a parchment liner folded over the long sides.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="lined-loaf-pan-contents" clip="lined-loaf-pan-opening" purpose="Food below the back edge" examplePath="M84 207 L137 140 H419 L479 207Z"/>
+      <slot idref="lined-loaf-pan-raised" clip="lined-loaf-pan-cutoff" purpose="Raised food behind the near edge" examplePath="M84 202 Q89 90 264 79 Q452 65 475 202Z"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <clipPath id="lined-loaf-pan-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M61 197 L125 123 H431 L498 197Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="lined-loaf-pan-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M61 197 V0 H498 V197Z" fill="#213344"/>
+    </clipPath>
+    <linearGradient id="lined-loaf-pan-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="lined-loaf-pan-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="lined-loaf-pan-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="lined-loaf-pan-back">
+      <g id="lined-loaf-pan-shadow">
+        <ellipse cx="298" cy="397" rx="208" ry="24" fill="#234759" opacity=".13"/>
+        <ellipse cx="272" cy="394" rx="149.76" ry="15.12" fill="#234759" opacity=".15"/>
+      </g>
+      <path d="M31 208 L113 109 H444 L527 208 L477 366 Q470 388 447 388 H107 Q84 388 80 366Z" fill="url(#lined-loaf-pan-teal)" stroke="#213344" stroke-width="8"/>
+      <path d="M30 213 L107 107 H449 L530 213Z" fill="url(#lined-loaf-pan-steel)" stroke="#213344" stroke-width="6"/>
+      <path d="M60 197 L125 123 H431 L501 197Z" fill="#225774" stroke="#213344" stroke-width="6"/>
+      <g id="lined-loaf-pan-parchment-back">
+        <path d="M134 193 L156 83 L148 51 Q253 63 397 49 L390 87 L423 193Z" fill="url(#lined-loaf-pan-cream)" stroke="#213344" stroke-width="5"/>
+        <path d="M156 83 Q269 98 390 87" fill="none" stroke="#dfb574" stroke-width="5"/>
+      </g>
+    </g>
+    <!-- Example for the next group: <path d="M84 207 L137 140 H419 L479 207Z" fill="#f5bc60"/> -->
+    <g id="lined-loaf-pan-contents" clip-path="url(#lined-loaf-pan-opening)"></g>
+    <!-- Example for the next group: <path d="M84 202 Q89 90 264 79 Q452 65 475 202Z" fill="#f5bc60"/> -->
+    <g id="lined-loaf-pan-raised" clip-path="url(#lined-loaf-pan-cutoff)"></g>
+    <g id="lined-loaf-pan-front">
+      <path d="M31 208 Q258 218 527 208 L476 368 Q471 390 443 390 H109 Q82 390 78 363Z" fill="url(#lined-loaf-pan-teal)" stroke="#213344" stroke-width="8"/>
+      <path d="M30 208 L60 197 H501 L527 208 Q258 218 30 208Z" fill="url(#lined-loaf-pan-steel)" stroke="#213344" stroke-width="6"/>
+      <g id="lined-loaf-pan-parchment-front">
+        <path d="M113 198 Q263 187 448 198 L423 291 Q277 305 139 290Z" fill="url(#lined-loaf-pan-cream)" stroke="#213344" stroke-width="5"/>
+        <path d="M123 218 Q259 209 437 220" fill="none" stroke="#cfab74" stroke-width="4"/>
+      </g>
+      <path d="M80 259 L105 348 Q106 366 123 367" fill="none" stroke="#fffde4" stroke-width="11"/>
+    </g>
+  </g>
+</svg>

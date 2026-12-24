@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="banana-title banana-description">
+  <title id="banana-title">Banana</title>
+  <desc id="banana-description">A curved yellow banana with brown freckles and a dark stem tip.</desc>
+  <defs>
+    <linearGradient id="banana-brown" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#e9ae67"/><stop offset=".52" stop-color="#a55636"/><stop offset="1" stop-color="#693445"/>
+    </linearGradient>
+    <linearGradient id="banana-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="banana-shadow">
+      <ellipse cx="305" cy="406" rx="202" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="403" rx="145.44" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M69 228 Q288 345 397 120 L401 45 L441 32 L454 105 Q514 187 431 307 C329 454 103 429 40 257Z" fill="url(#banana-gold)" stroke="#213344" stroke-width="8"/>
+    <path d="M401 48 L406 27 L444 23 L446 45 L405 57Z" fill="url(#banana-brown)" stroke="#213344" stroke-width="7"/>
+    <path d="M40 257 L27 235 Q32 211 55 213 L69 228Z" fill="url(#banana-brown)" stroke="#213344" stroke-width="7"/>
+    <path d="M72 264 Q316 425 440 144" fill="none" stroke="#ae622c" stroke-width="5"/>
+    <path d="M135 263 Q307 303 394 145 Q327 316 135 263Z" fill="#fffde4"/>
+    <ellipse cx="338" cy="339" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="353" cy="332" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="362" cy="313" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="271" cy="371" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="151" cy="302" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="176" cy="307" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="419" cy="188" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="429" cy="198" rx="6" ry="5" fill="#92512d"/>
+    <ellipse cx="285" cy="275" rx="6" ry="5" fill="#92512d"/>
+  </g>
+</svg>

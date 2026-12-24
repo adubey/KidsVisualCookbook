@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="butter-title butter-description">
+  <title id="butter-title">Butter</title>
+  <desc id="butter-description">A yellow stick of butter on a partly unfolded cream wrapper.</desc>
+  <defs>
+    <linearGradient id="butter-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="butter-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="butter-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="butter-shadow">
+      <ellipse cx="283" cy="388" rx="212" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="257" cy="385" rx="152.64" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M35 300 L82 87 L338 42 L515 204 L531 340 L274 419Z" fill="url(#butter-cream)" stroke="#213344" stroke-width="7"/>
+    <path d="M64 310 L137 186 L423 146 L514 296 L276 380Z" fill="url(#butter-steel)" stroke="#213344" stroke-width="5"/>
+    <path d="M94 179 L338 108 L459 156 L461 276 L212 353 L96 297Z" fill="url(#butter-gold)" stroke="#213344" stroke-width="8"/>
+    <path d="M94 179 L338 108 L459 156 L211 233Z" fill="#fff59e" stroke="#213344" stroke-width="6"/>
+    <path d="M211 233 L212 353 L96 297 L94 179Z" fill="#ffdc65" stroke="#213344" stroke-width="6"/>
+    <path d="M35 300 L132 297 L188 342 L276 358 L331 320 L531 273 L531 340 L274 419Z" fill="url(#butter-cream)" stroke="#213344" stroke-width="7"/>
+    <path d="M121 183 L211 222 L296 197" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M233 114 l45 -14 M183 128 l29 -8" fill="none" stroke="#bd9c6d" stroke-width="5"/>
+  </g>
+</svg>

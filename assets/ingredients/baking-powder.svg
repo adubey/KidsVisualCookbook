@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="baking-powder-title baking-powder-description">
+  <title id="baking-powder-title">Baking powder</title>
+  <desc id="baking-powder-description">A red lidded tin marked with a tall rising muffin.</desc>
+  <defs>
+    <linearGradient id="baking-powder-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="baking-powder-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+    <linearGradient id="baking-powder-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="baking-powder-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="baking-powder-shadow">
+      <ellipse cx="305" cy="432" rx="186" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="133.92" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M123 86 Q277 44 423 86 L418 387 C416 450 128 443 124 388Z" fill="url(#baking-powder-red)" stroke="#213344" stroke-width="8"/>
+    <path d="M125 361 Q259 421 418 363 L419 397 C391 446 162 439 124 399Z" fill="url(#baking-powder-steel)" stroke="#213344" stroke-width="6"/>
+    <path d="M114 60 Q275 12 431 61 L431 107 C422 160 137 159 114 105Z" fill="url(#baking-powder-steel)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="272" cy="63" rx="159" ry="39" fill="url(#baking-powder-steel)" stroke="#213344" stroke-width="7"/>
+    <path d="M148 56 Q199 32 332 41" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M147 139 Q134 170 143 314 Q157 284 165 148Z" fill="#fffde4"/>
+    <ellipse cx="276" cy="259" rx="101" ry="98" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <path d="M214 255 L230 321 Q273 335 319 321 L333 254Z" fill="url(#baking-powder-teal)" stroke="#213344" stroke-width="6"/>
+    <path d="M248 264 L253 308 M275 264 V311 M304 264 L298 308" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M204 264 Q189 229 220 218 Q230 191 250 198 Q276 164 304 198 Q336 196 339 220 Q369 243 344 266Z" fill="url(#baking-powder-gold)" stroke="#213344" stroke-width="6"/>
+    <ellipse cx="280" cy="202" rx="6" ry="6" fill="#ac562d"/>
+    <ellipse cx="239" cy="229" rx="6" ry="6" fill="#ac562d"/>
+    <ellipse cx="303" cy="240" rx="6" ry="6" fill="#ac562d"/>
+  </g>
+</svg>

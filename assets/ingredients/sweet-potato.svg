@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="sweet-potato-title sweet-potato-description">
+  <title id="sweet-potato-title">Sweet potato</title>
+  <desc id="sweet-potato-description">One tapered russet sweet potato with a bright orange cut end.</desc>
+  <defs>
+    <linearGradient id="sweet-potato-brown" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#e9ae67"/><stop offset=".52" stop-color="#a55636"/><stop offset="1" stop-color="#693445"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="sweet-potato-shadow">
+      <ellipse cx="292" cy="396" rx="211" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="266" cy="393" rx="151.92" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M54 273 C42 200 152 100 256 103 Q357 96 433 45 Q477 13 462 69 C533 200 431 224 403 290 Q363 388 198 397Z" fill="url(#sweet-potato-brown)" stroke="#213344" stroke-width="9"/>
+    <path d="M135 181 Q188 136 258 131 M294 125 l16 -5" fill="none" stroke="#ffca77" stroke-width="12"/>
+    <path d="M275 313 q24 17 39 -12 M364 181 q21 12 29 -12 M199 195 q19 12 28 -7 M411 114 l-7 13 M355 274 l7 -11 M296 215 l15 -4" fill="none" stroke="#7f3829" stroke-width="7"/>
+    <g transform="rotate(-38 151 312)">
+      <ellipse cx="151" cy="312" rx="90" ry="124" fill="#dc6423" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="151" cy="312" rx="78" ry="110" fill="#ff9731"/>
+      <path d="M100 267 Q117 209 160 222 M182 393 l9 -10" fill="none" stroke="#ffd875" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

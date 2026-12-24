@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="plate-title plate-description">
+  <title id="plate-title">Plate</title>
+  <desc id="plate-description">An empty ivory plate with a teal rim and a thin gold stripe.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="plate-contents" clip="plate-opening" purpose="Food below the back edge" examplePath="M125 238 C125 163 427 163 427 238 C427 312 125 312 125 238Z"/>
+      <slot idref="plate-raised" clip="plate-cutoff" purpose="Raised food behind the near edge" examplePath="M138 248 Q268 -55 415 248 Q290 349 138 248Z"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <clipPath id="plate-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M94 234 C94 128 460 128 460 234 C460 341 94 341 94 234Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="plate-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M94 234 V0 H460 V234 C460 341 94 341 94 234Z" fill="#213344"/>
+    </clipPath>
+    <linearGradient id="plate-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="plate-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="plate-back">
+      <g id="plate-shadow">
+        <ellipse cx="299" cy="366" rx="223" ry="24" fill="#234759" opacity=".13"/>
+        <ellipse cx="273" cy="363" rx="160.56" ry="15.12" fill="#234759" opacity=".15"/>
+      </g>
+      <ellipse cx="277" cy="260" rx="248" ry="129" fill="url(#plate-teal)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="277" cy="234" rx="253" ry="131" fill="url(#plate-cream)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="277" cy="234" rx="223" ry="108" fill="none" stroke="#119b9d" stroke-width="9"/>
+      <ellipse cx="277" cy="234" rx="203" ry="93" fill="none" stroke="#efae45" stroke-width="5"/>
+      <ellipse cx="277" cy="234" rx="184" ry="80" fill="#fefbf0" stroke="#95b5c5" stroke-width="4"/>
+    </g>
+    <!-- Example for the next group: <path d="M125 238 C125 163 427 163 427 238 C427 312 125 312 125 238Z" fill="#f5bc60"/> -->
+    <g id="plate-contents" clip-path="url(#plate-opening)"></g>
+    <!-- Example for the next group: <path d="M138 248 Q268 -55 415 248 Q290 349 138 248Z" fill="#f5bc60"/> -->
+    <g id="plate-raised" clip-path="url(#plate-cutoff)"></g>
+    <g id="plate-front">
+      <path d="M24 234 C24 409 530 409 530 234" fill="none" stroke="#213344" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

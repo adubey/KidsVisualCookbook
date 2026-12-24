@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="lined-baking-sheet-title lined-baking-sheet-description">
+  <title id="lined-baking-sheet-title">Lined baking sheet</title>
+  <desc id="lined-baking-sheet-description">A wide rimmed baking sheet lined with a cream sheet of parchment.</desc>
+  <metadata>
+    <vessel xmlns="urn:visual-cookbook:svg" units="viewBox" light="upper-left">
+      <slot idref="lined-baking-sheet-contents" clip="lined-baking-sheet-opening" purpose="Food below the back edge" examplePath="M104 305 L149 150 H407 L453 305Z"/>
+      <slot idref="lined-baking-sheet-raised" clip="lined-baking-sheet-cutoff" purpose="Raised food behind the near edge" examplePath="M148 363 Q228 -126 406 363Z"/>
+    </vessel>
+  </metadata>
+  <defs>
+    <clipPath id="lined-baking-sheet-opening" clipPathUnits="userSpaceOnUse">
+      <path d="M55 342 L119 115 H441 L504 342 Q279 348 55 342Z" fill="#213344"/>
+    </clipPath>
+    <clipPath id="lined-baking-sheet-cutoff" clipPathUnits="userSpaceOnUse">
+      <path d="M55 342 V0 H504 V342 Q279 348 55 342Z" fill="#213344"/>
+    </clipPath>
+    <linearGradient id="lined-baking-sheet-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="lined-baking-sheet-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="lined-baking-sheet-back">
+      <g id="lined-baking-sheet-shadow">
+        <ellipse cx="292" cy="397" rx="235" ry="24" fill="#234759" opacity=".13"/>
+        <ellipse cx="266" cy="394" rx="169.2" ry="15.12" fill="#234759" opacity=".15"/>
+      </g>
+      <path d="M26 341 L95 99 Q97 80 124 80 H433 Q458 80 464 98 L534 341 L527 384 Q524 397 496 398 H62 Q30 398 30 378Z" fill="url(#lined-baking-sheet-steel)" stroke="#213344" stroke-width="8"/>
+      <path d="M48 345 L113 108 H445 L512 345Z" fill="#7794a9" stroke="#213344" stroke-width="5"/>
+      <g id="lined-baking-sheet-parchment">
+        <path d="M52 351 L117 114 Q118 96 152 109 H414 Q453 91 446 136 L506 351Z" fill="url(#lined-baking-sheet-cream)" stroke="#213344" stroke-width="5"/>
+        <path d="M116 114 Q126 91 152 109 L137 135Z M414 109 Q452 91 446 136Z" fill="#edca93" stroke="#213344" stroke-width="4"/>
+      </g>
+    </g>
+    <!-- Example for the next group: <path d="M104 305 L149 150 H407 L453 305Z" fill="#f5bc60"/> -->
+    <g id="lined-baking-sheet-contents" clip-path="url(#lined-baking-sheet-opening)"></g>
+    <!-- Example for the next group: <path d="M148 363 Q228 -126 406 363Z" fill="#f5bc60"/> -->
+    <g id="lined-baking-sheet-raised" clip-path="url(#lined-baking-sheet-cutoff)"></g>
+    <g id="lined-baking-sheet-front">
+      <path d="M26 341 Q279 348 534 341 L527 384 Q524 397 496 398 H62 Q30 398 30 378Z" fill="url(#lined-baking-sheet-steel)" stroke="#213344" stroke-width="7"/>
+      <path d="M47 359 L265 361" fill="none" stroke="#fffde4" stroke-width="9"/>
+    </g>
+  </g>
+</svg>

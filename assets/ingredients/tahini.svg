@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="tahini-title tahini-description">
+  <title id="tahini-title">Tahini</title>
+  <desc id="tahini-description">A teal-lidded jar of tan paste marked with pale sesame seeds.</desc>
+  <defs>
+    <linearGradient id="tahini-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+    <linearGradient id="tahini-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="tahini-shadow">
+      <ellipse cx="305" cy="432" rx="171" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="123.12" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M159 111 L159 149 Q126 169 127 197 L134 386 C129 446 412 443 411 388 L415 197 Q416 165 382 147 L379 110Z" fill="url(#tahini-wood)" stroke="#213344" stroke-width="8"/>
+    <path d="M136 70 Q148 22 398 53 Q416 58 412 130 C380 163 145 149 135 125Z" fill="url(#tahini-teal)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="273" cy="65" rx="137" ry="32" fill="url(#tahini-teal)" stroke="#213344" stroke-width="7"/>
+    <path d="M165 59 Q201 41 318 46" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M167 101 v23 M190 101 v23 M213 101 v23 M236 101 v23 M259 101 v23 M282 101 v23 M305 101 v23 M328 101 v23 M351 101 v23 M374 101 v23" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M152 198 Q183 160 168 201 L162 354 Q139 389 152 198Z" fill="#fffde4"/>
+    <path d="M389 163 Q412 206 404 392 Q374 429 183 416 Q385 403 389 163Z" fill="#233663" opacity=".19"/>
+    <ellipse cx="277" cy="279" rx="97" ry="87" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(241 256) rotate(-35)">
+      <path d="M0 -31 Q-40 22 0 26 Q37 21 0 -31Z" fill="#fff2ae" stroke="#213344" stroke-width="4"/>
+    </g>
+    <g transform="translate(302 242) rotate(34)">
+      <path d="M0 -31 Q-40 22 0 26 Q37 21 0 -31Z" fill="#fff2ae" stroke="#213344" stroke-width="4"/>
+    </g>
+    <g transform="translate(276 313) rotate(16)">
+      <path d="M0 -31 Q-40 22 0 26 Q37 21 0 -31Z" fill="#fff2ae" stroke="#213344" stroke-width="4"/>
+    </g>
+    <g transform="translate(333 298) rotate(37)">
+      <path d="M0 -31 Q-40 22 0 26 Q37 21 0 -31Z" fill="#fff2ae" stroke="#213344" stroke-width="4"/>
+    </g>
+    <g transform="translate(224 310) rotate(-58)">
+      <path d="M0 -31 Q-40 22 0 26 Q37 21 0 -31Z" fill="#fff2ae" stroke="#213344" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

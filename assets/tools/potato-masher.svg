@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="potato-masher-title potato-masher-description">
+  <title id="potato-masher-title">Potato masher</title>
+  <desc id="potato-masher-description">A sturdy teal handle above a zigzag wire mashing base.</desc>
+  <defs>
+    <linearGradient id="potato-masher-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="potato-masher-shadow">
+      <ellipse cx="258" cy="425" rx="187" ry="18" fill="#234759" opacity=".13"/>
+      <ellipse cx="232" cy="422" rx="134.64" ry="11.34" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(280 234) rotate(26) scale(0.88) translate(0 -265)">
+      <path d="M0 136 L0 238 Q-2 269 -123 306 Q-151 321 -152 432 L-152 448 Q-144 479 -121 453 L-88 391 Q-74 373 -65 404 L-47 467 Q-36 487 -22 455 L7 393 Q18 372 32 408 L47 467 Q58 482 72 450 L93 395 Q106 372 117 406 L135 453 Q153 475 153 438 L152 353 Q152 316 117 304 Q3 265 0 238" fill="none" stroke="#213344" stroke-width="29"/>
+      <path d="M0 136 L0 238 Q-2 269 -123 306 Q-151 321 -152 432 L-152 448 Q-144 479 -121 453 L-88 391 Q-74 373 -65 404 L-47 467 Q-36 487 -22 455 L7 393 Q18 372 32 408 L47 467 Q58 482 72 450 L93 395 Q106 372 117 406 L135 453 Q153 475 153 438 L152 353 Q152 316 117 304 Q3 265 0 238" fill="none" stroke="#b2c9df" stroke-width="17"/>
+      <path d="M0 136 L0 238 Q-2 269 -123 306 Q-151 321 -152 432 L-152 448 Q-144 479 -121 453 L-88 391 Q-74 373 -65 404 L-47 467 Q-36 487 -22 455 L7 393 Q18 372 32 408 L47 467 Q58 482 72 450 L93 395 Q106 372 117 406 L135 453 Q153 475 153 438 L152 353 Q152 316 117 304 Q3 265 0 238" fill="none" stroke="#f5ffe5" stroke-width="4.76"/>
+      <rect x="-48" y="15" width="96" height="217" rx="45" fill="url(#potato-masher-teal)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="0" cy="50" rx="11" ry="11" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+      <path d="M-33 75 v117" fill="none" stroke="#fffde4" stroke-width="11"/>
+      <path d="M-43 194 q43 10 86 0" fill="none" stroke="#213344" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="milk-title milk-description">
+  <title id="milk-title">Milk</title>
+  <desc id="milk-description">A blue and white folded milk carton with a white splash and drop.</desc>
+  <defs>
+    <linearGradient id="milk-blue" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#96edff"/><stop offset=".52" stop-color="#4dabf3"/><stop offset="1" stop-color="#2758af"/>
+    </linearGradient>
+    <linearGradient id="milk-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="milk-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="milk-shadow">
+      <ellipse cx="305" cy="432" rx="175" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="126.0" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M115 154 L172 77 L173 32 L376 43 L378 86 L435 144 L426 398 L343 435 L121 404Z" fill="url(#milk-cream)" stroke="#213344" stroke-width="8"/>
+    <path d="M115 154 L341 169 L435 144 L378 86 L172 77Z" fill="url(#milk-blue)" stroke="#213344" stroke-width="6"/>
+    <path d="M341 169 L435 144 L426 398 L343 435Z" fill="url(#milk-steel)" stroke="#213344" stroke-width="6"/>
+    <path d="M341 169 L378 86 L435 144 L392 123Z" fill="url(#milk-cream)" stroke="#213344" stroke-width="5"/>
+    <path d="M125 325 Q167 287 219 327 Q286 374 339 304 L339 428 L125 401Z" fill="url(#milk-blue)"/>
+    <g transform="translate(230 254) scale(0.88)">
+      <path d="M0 -75 C-8 -44 -62 -4 -56 33 C-52 97 48 96 55 34 C62 -4 12 -44 0 -75Z" fill="url(#milk-cream)" stroke="#213344" stroke-width="6"/>
+      <path d="M-38 26 Q-40 6 -11 -24 Q-28 3 -27 21 Q-30 36 -38 26Z" fill="#fffde4"/>
+    </g>
+    <ellipse cx="181" cy="126" rx="34" ry="19" fill="url(#milk-cream)" stroke="#213344" stroke-width="5"/>
+    <path d="M190 49 L330 57" fill="none" stroke="#52a7ea" stroke-width="8"/>
+  </g>
+</svg>

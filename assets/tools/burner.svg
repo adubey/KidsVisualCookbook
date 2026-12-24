@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="burner-title burner-description">
+  <title id="burner-title">Burner</title>
+  <desc id="burner-description">A single electric cooking ring on a teal hob with a heat dial.</desc>
+  <defs>
+    <linearGradient id="burner-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="burner-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+    <linearGradient id="burner-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="burner-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="burner-shadow">
+      <ellipse cx="292" cy="402" rx="230" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="266" cy="399" rx="165.6" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M29 294 V353 Q27 401 73 408 H475 Q527 408 526 364 V292Z" fill="url(#burner-teal)" stroke="#213344" stroke-width="8"/>
+    <path d="M36 282 L96 107 Q103 80 146 80 H421 Q458 80 466 110 L521 281 Q540 321 493 329 H64 Q14 326 36 282Z" fill="url(#burner-steel)" stroke="#213344" stroke-width="8"/>
+    <ellipse cx="279" cy="203" rx="184" ry="101" fill="#354358" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="279" cy="203" rx="150" ry="76.5" fill="none" stroke="#ff744a" stroke-width="10"/>
+    <ellipse cx="279" cy="203" rx="106" ry="54.06" fill="none" stroke="#ff744a" stroke-width="10"/>
+    <ellipse cx="279" cy="203" rx="60" ry="30.6" fill="none" stroke="#ff744a" stroke-width="10"/>
+    <ellipse cx="277" cy="367" rx="38" ry="34" fill="url(#burner-cream)" stroke="#213344" stroke-width="6"/>
+    <path d="M277 342 L277 363" fill="none" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="367" cy="367" rx="11" ry="11" fill="url(#burner-red)" stroke="#213344" stroke-width="4"/>
+  </g>
+</svg>
