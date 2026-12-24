@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="fork-title fork-description">
+  <title id="fork-title">Fork</title>
+  <desc id="fork-description">Four silver tines on a coral-handled fork.</desc>
+  <defs>
+    <linearGradient id="fork-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+    <linearGradient id="fork-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="fork-shadow">
+      <ellipse cx="258" cy="425" rx="187" ry="18" fill="#234759" opacity=".13"/>
+      <ellipse cx="232" cy="422" rx="134.64" ry="11.34" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(280 234) rotate(48) scale(0.99) translate(0 -265)">
+      <path d="M0 137 V367" fill="none" stroke="#213344" stroke-width="38"/>
+      <path d="M0 137 V367" fill="none" stroke="#b2c9df" stroke-width="26"/>
+      <path d="M0 137 V367" fill="none" stroke="#f5ffe5" stroke-width="7.28"/>
+      <path d="M-62 513 L-68 347 Q-69 320 -18 310 L18 310 Q67 319 67 348 L60 513 Q52 520 48 510 L39 371 Q33 356 26 372 L23 509 Q19 521 13 510 L7 371 Q0 356 -7 371 L-13 510 Q-19 521 -23 510 L-27 371 Q-34 354 -40 371 L-48 510 Q-56 520 -62 513Z" fill="url(#fork-steel)" stroke="#213344" stroke-width="6"/>
+      <rect x="-37" y="0" width="74" height="231" rx="34" fill="url(#fork-red)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="0" cy="35" rx="11" ry="11" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+      <path d="M-22 60 v131" fill="none" stroke="#fffde4" stroke-width="11"/>
+      <path d="M-32 193 q32 10 64 0" fill="none" stroke="#213344" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

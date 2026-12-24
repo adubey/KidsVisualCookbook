@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="instant-yeast-title instant-yeast-description">
+  <title id="instant-yeast-title">Instant yeast</title>
+  <desc id="instant-yeast-description">A small green foil packet with crimped edges, a bread roll and rising bubbles.</desc>
+  <defs>
+    <linearGradient id="instant-yeast-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="instant-yeast-green" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#dbf071"/><stop offset=".52" stop-color="#80c43b"/><stop offset="1" stop-color="#218053"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="instant-yeast-shadow">
+      <ellipse cx="305" cy="432" rx="175" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="126.0" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M132 43 L154 51 L169 39 L190 47 L208 37 L227 46 L251 36 L267 46 L290 34 L310 43 L332 33 L355 42 L376 32 L405 38 Q399 236 427 421 L398 414 L379 426 L358 416 L338 426 L318 416 L296 427 L277 418 L250 431 L229 421 L207 432 L180 421 L154 433 Q117 241 132 43Z" fill="url(#instant-yeast-green)" stroke="#213344" stroke-width="8"/>
+    <path d="M138 91 L399 78 M153 389 L415 376" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M154 109 Q146 188 157 301" fill="none" stroke="#fffde4" stroke-width="10"/>
+    <ellipse cx="275" cy="239" rx="114" ry="120" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <path d="M188 282 C179 185 354 174 362 271 C356 330 197 334 188 282Z" fill="url(#instant-yeast-gold)" stroke="#213344" stroke-width="6"/>
+    <path d="M219 227 Q249 217 255 257 M261 212 Q289 212 298 245 M306 216 Q337 228 336 249" fill="none" stroke="#9d4a26" stroke-width="8"/>
+    <ellipse cx="253" cy="166" rx="18" ry="18" fill="url(#instant-yeast-gold)" stroke="#213344" stroke-width="4"/>
+    <ellipse cx="302" cy="148" rx="10" ry="10" fill="url(#instant-yeast-gold)" stroke="#213344" stroke-width="4"/>
+    <ellipse cx="305" cy="181" rx="8" ry="8" fill="url(#instant-yeast-gold)" stroke="#213344" stroke-width="4"/>
+  </g>
+</svg>

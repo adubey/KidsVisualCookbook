@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="oil-title oil-description">
+  <title id="oil-title">Oil</title>
+  <desc id="oil-description">A clear bottle of golden cooking oil with a green cap and a drop emblem.</desc>
+  <defs>
+    <linearGradient id="oil-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="oil-green" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#dbf071"/><stop offset=".52" stop-color="#80c43b"/><stop offset="1" stop-color="#218053"/>
+    </linearGradient>
+    <linearGradient id="oil-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="oil-shadow">
+      <ellipse cx="305" cy="432" rx="150" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="108.0" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M215 70 L212 126 C205 187 127 165 127 253 L135 382 Q134 432 266 433 Q410 433 408 388 L413 241 C412 181 323 174 324 117 L324 70Z" fill="url(#oil-steel)" stroke="#213344" stroke-width="8"/>
+    <path d="M152 220 Q270 239 388 218 Q407 231 390 383 C389 427 155 428 153 382 Q139 253 152 220Z" fill="url(#oil-gold)" stroke="#213344" stroke-width="4"/>
+    <rect x="202" y="31" width="134" height="64" rx="15" fill="url(#oil-green)" stroke="#213344" stroke-width="7"/>
+    <path d="M224 47 V77 M243 47 V77 M262 47 V77 M281 47 V77 M300 47 V77 M319 47 V77" fill="none" stroke="#347643" stroke-width="5"/>
+    <ellipse cx="275" cy="319" rx="80" ry="81" fill="#fffde4" stroke="#213344" stroke-width="4"/>
+    <g transform="translate(275 316) scale(0.83)">
+      <path d="M0 -75 C-8 -44 -62 -4 -56 33 C-52 97 48 96 55 34 C62 -4 12 -44 0 -75Z" fill="url(#oil-gold)" stroke="#213344" stroke-width="6"/>
+      <path d="M-38 26 Q-40 6 -11 -24 Q-28 3 -27 21 Q-30 36 -38 26Z" fill="#fffde4"/>
+    </g>
+    <path d="M168 236 L169 351 M177 197 L218 161" fill="none" stroke="#fffde4" stroke-width="11"/>
+  </g>
+</svg>

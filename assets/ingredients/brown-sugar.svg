@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="brown-sugar-title brown-sugar-description">
+  <title id="brown-sugar-title">Brown sugar</title>
+  <desc id="brown-sugar-description">An amber paper bag with a molasses drop and a crumbly brown sugar mound.</desc>
+  <defs>
+    <linearGradient id="brown-sugar-brown" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#e9ae67"/><stop offset=".52" stop-color="#a55636"/><stop offset="1" stop-color="#693445"/>
+    </linearGradient>
+    <linearGradient id="brown-sugar-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="brown-sugar-shadow">
+      <ellipse cx="282" cy="432" rx="218" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="256" cy="429" rx="156.96" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M100 49 Q258 16 388 46 L383 103 Q419 147 401 324 L422 408 Q268 449 66 419 L83 341 Q52 190 106 101Z" fill="url(#brown-sugar-wood)" stroke="#213344" stroke-width="8"/>
+    <path d="M106 101 Q246 77 383 103 M82 341 L110 391 M358 134 L383 103" fill="none" stroke="#213344" stroke-width="5"/>
+    <path d="M381 111 Q387 326 359 374 L131 421 Q293 443 417 405 L398 330 Q415 165 381 111Z" fill="#233663" opacity=".19"/>
+    <path d="M119 59 Q231 34 357 54Z M128 114 Q83 165 98 255 Q118 140 146 111Z" fill="#fffde4"/>
+    <ellipse cx="237" cy="252" rx="117" ry="119" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <path d="M225 161 C220 200 140 245 190 298 C237 352 332 297 277 229Z" fill="url(#brown-sugar-brown)" stroke="#213344" stroke-width="7"/>
+    <path d="M204 239 Q182 270 208 287" fill="none" stroke="#fffde4" stroke-width="11"/>
+    <path d="M299 427 C354 408 372 343 410 354 C453 357 467 404 517 419 Q549 440 473 448 C348 459 264 444 299 427Z" fill="url(#brown-sugar-wood)" stroke="#213344" stroke-width="6"/>
+    <ellipse cx="367" cy="404" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="393" cy="392" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="415" cy="374" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="440" cy="402" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="408" cy="416" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="320" cy="423" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="368" cy="436" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="480" cy="423" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="457" cy="434" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="402" cy="429" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="333" cy="456" rx="4" ry="3" fill="#8f4f26"/>
+    <ellipse cx="500" cy="402" rx="4" ry="3" fill="#8f4f26"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="oven-mitt-title oven-mitt-description">
+  <title id="oven-mitt-title">Oven mitt</title>
+  <desc id="oven-mitt-description">A thick quilted coral oven mitt with a yellow cuff.</desc>
+  <defs>
+    <linearGradient id="oven-mitt-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="oven-mitt-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="oven-mitt-shadow">
+      <ellipse cx="305" cy="432" rx="150" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="108.0" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="rotate(13 279 232)">
+      <path d="M191 373 Q88 323 72 227 Q65 160 120 177 Q142 183 161 216 L161 126 C159 -5 388 -24 403 121 Q425 265 382 371Z" fill="url(#oven-mitt-red)" stroke="#213344" stroke-width="8"/>
+      <path d="M162 216 Q171 231 171 257 M185 110 L387 308 M175 197 L322 343 M242 60 L391 201 M325 49 L385 111 M191 172 L295 64 M202 260 L371 97 M218 337 L393 163 M311 337 L393 257" fill="none" stroke="#b2384c" stroke-width="6"/>
+      <path d="M193 138 Q185 86 238 60 M95 210 Q91 236 113 255" fill="none" stroke="#fffde4" stroke-width="11"/>
+      <rect x="168" y="339" width="228" height="83" rx="18" fill="url(#oven-mitt-gold)" stroke="#213344" stroke-width="8"/>
+      <path d="M186 358 H374 M186 400 H374" fill="none" stroke="#ac5a2a" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="ground-cumin-title ground-cumin-description">
+  <title id="ground-cumin-title">Ground cumin</title>
+  <desc id="ground-cumin-description">A red-capped spice jar of brown cumin with three ridged seeds.</desc>
+  <defs>
+    <linearGradient id="ground-cumin-brown" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#e9ae67"/><stop offset=".52" stop-color="#a55636"/><stop offset="1" stop-color="#693445"/>
+    </linearGradient>
+    <linearGradient id="ground-cumin-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+    <linearGradient id="ground-cumin-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="ground-cumin-shadow">
+      <ellipse cx="305" cy="432" rx="171" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="123.12" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M159 111 L159 149 Q126 169 127 197 L134 386 C129 446 412 443 411 388 L415 197 Q416 165 382 147 L379 110Z" fill="url(#ground-cumin-brown)" stroke="#213344" stroke-width="8"/>
+    <path d="M136 70 Q148 22 398 53 Q416 58 412 130 C380 163 145 149 135 125Z" fill="url(#ground-cumin-red)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="273" cy="65" rx="137" ry="32" fill="url(#ground-cumin-red)" stroke="#213344" stroke-width="7"/>
+    <path d="M165 59 Q201 41 318 46" fill="none" stroke="#fffde4" stroke-width="9"/>
+    <path d="M167 101 v23 M190 101 v23 M213 101 v23 M236 101 v23 M259 101 v23 M282 101 v23 M305 101 v23 M328 101 v23 M351 101 v23 M374 101 v23" fill="none" stroke="#213344" stroke-width="4"/>
+    <path d="M152 198 Q183 160 168 201 L162 354 Q139 389 152 198Z" fill="#fffde4"/>
+    <path d="M389 163 Q412 206 404 392 Q374 429 183 416 Q385 403 389 163Z" fill="#233663" opacity=".19"/>
+    <ellipse cx="277" cy="279" rx="97" ry="87" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+    <g transform="translate(236 280) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="17" ry="48" fill="url(#ground-cumin-wood)" stroke="#213344" stroke-width="5"/>
+      <path d="M0 -34 Q-7 6 1 37" fill="none" stroke="#793b29" stroke-width="4"/>
+    </g>
+    <g transform="translate(282 260) rotate(13)">
+      <ellipse cx="0" cy="0" rx="17" ry="48" fill="url(#ground-cumin-wood)" stroke="#213344" stroke-width="5"/>
+      <path d="M0 -34 Q-7 6 1 37" fill="none" stroke="#793b29" stroke-width="4"/>
+    </g>
+    <g transform="translate(312 304) rotate(56)">
+      <ellipse cx="0" cy="0" rx="17" ry="48" fill="url(#ground-cumin-wood)" stroke="#213344" stroke-width="5"/>
+      <path d="M0 -34 Q-7 6 1 37" fill="none" stroke="#793b29" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

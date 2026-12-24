@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="spatula-title spatula-description">
+  <title id="spatula-title">Spatula</title>
+  <desc id="spatula-description">A wide slotted turner for flipping pancakes, with a teal handle.</desc>
+  <defs>
+    <linearGradient id="spatula-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="spatula-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="spatula-shadow">
+      <ellipse cx="258" cy="425" rx="187" ry="18" fill="#234759" opacity=".13"/>
+      <ellipse cx="232" cy="422" rx="134.64" ry="11.34" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(280 234) rotate(54) scale(0.96) translate(0 -265)">
+      <path d="M0 168 V367" fill="none" stroke="#213344" stroke-width="38"/>
+      <path d="M0 168 V367" fill="none" stroke="#b2c9df" stroke-width="26"/>
+      <path d="M0 168 V367" fill="none" stroke="#f5ffe5" stroke-width="7.28"/>
+      <path d="M-110 502 L-89 369 Q-87 344 -18 319 L18 319 Q90 342 92 371 L111 502 Q112 517 98 518 H-99 Q-113 517 -110 502Z" fill="url(#spatula-steel)" stroke="#213344" stroke-width="8"/>
+      <g transform="rotate(-4 0 375)">
+        <rect x="-54" y="366" width="20" height="109" rx="10" fill="#496276" stroke="#213344" stroke-width="5"/>
+      </g>
+      <g transform="rotate(0 0 375)">
+        <rect x="-10" y="366" width="20" height="109" rx="10" fill="#496276" stroke="#213344" stroke-width="5"/>
+      </g>
+      <g transform="rotate(4 0 375)">
+        <rect x="34" y="366" width="20" height="109" rx="10" fill="#496276" stroke="#213344" stroke-width="5"/>
+      </g>
+      <path d="M-92 493 L58 493" fill="none" stroke="#fffde4" stroke-width="11"/>
+      <rect x="-37" y="0" width="74" height="216" rx="34" fill="url(#spatula-teal)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="0" cy="35" rx="11" ry="11" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+      <path d="M-22 60 v116" fill="none" stroke="#fffde4" stroke-width="11"/>
+      <path d="M-32 178 q32 10 64 0" fill="none" stroke="#213344" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

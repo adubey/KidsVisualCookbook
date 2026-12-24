@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="mango-title mango-description">
+  <title id="mango-title">Mango</title>
+  <desc id="mango-description">A golden mango with a red blush and one green leaf.</desc>
+  <defs>
+    <linearGradient id="mango-gold" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fff099"/><stop offset=".52" stop-color="#ffc049"/><stop offset="1" stop-color="#e68022"/>
+    </linearGradient>
+    <linearGradient id="mango-green" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#dbf071"/><stop offset=".52" stop-color="#80c43b"/><stop offset="1" stop-color="#218053"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="mango-shadow">
+      <ellipse cx="299" cy="419" rx="182" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="273" cy="416" rx="131.04" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M348 82 C217 47 169 138 139 214 Q121 274 64 305 Q19 325 99 375 C244 486 493 392 473 205 Q458 99 348 82Z" fill="url(#mango-gold)" stroke="#213344" stroke-width="8"/>
+    <path d="M177 146 C248 3 483 88 469 232 Q395 118 299 146 Q223 175 177 146Z" fill="#ef5945"/>
+    <path d="M340 100 Q287 2 155 54 Q214 126 340 100Z" fill="url(#mango-green)" stroke="#213344" stroke-width="7"/>
+    <path d="M202 61 Q288 77 340 100 L362 46" fill="none" stroke="#213344" stroke-width="7"/>
+    <path d="M142 290 Q184 244 191 207 Q229 184 215 223 Q177 304 142 290Z" fill="#fffde4"/>
+    <ellipse cx="396" cy="140" rx="5" ry="4" fill="#ffb849"/>
+    <ellipse cx="413" cy="158" rx="5" ry="4" fill="#ffb849"/>
+    <ellipse cx="383" cy="157" rx="5" ry="4" fill="#ffb849"/>
+    <ellipse cx="427" cy="185" rx="5" ry="4" fill="#ffb849"/>
+    <ellipse cx="405" cy="180" rx="5" ry="4" fill="#ffb849"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="cooling-rack-title cooling-rack-description">
+  <title id="cooling-rack-title">Cooling rack</title>
+  <desc id="cooling-rack-description">A raised wire cooling rack with an open grid and two short feet.</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="cooling-rack-shadow">
+      <ellipse cx="288" cy="385" rx="224" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="262" cy="382" rx="161.28" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M67 326 V370 H109 M475 326 V370 H437" fill="none" stroke="#213344" stroke-width="25"/>
+    <path d="M67 326 V370 H109 M475 326 V370 H437" fill="none" stroke="#b2c9df" stroke-width="13"/>
+    <path d="M67 326 V370 H109 M475 326 V370 H437" fill="none" stroke="#f5ffe5" stroke-width="3.64"/>
+    <path d="M39 338 L111 117 Q114 102 134 102 H426 Q444 102 449 117 L520 338 Q524 353 500 353 H56 Q32 353 39 338Z" fill="none" stroke="#213344" stroke-width="15"/>
+    <path d="M123 106 L62 349 M149 106 L98 349 M175 106 L134 349 M201 106 L170 349 M227 106 L206 349 M253 106 L242 349 M279 106 L278 349 M305 106 L314 349 M331 106 L350 349 M357 106 L386 349 M383 106 L422 349 M409 106 L458 349 M435 106 L494 349 M103 130 H454 M95 158 H462 M87 186 H470 M79 214 H478 M71 242 H486 M63 270 H494 M55 298 H502 M47 326 H510" fill="none" stroke="#48637b" stroke-width="8"/>
+    <path d="M57 295 L115 117 Q117 107 135 107 H419" fill="none" stroke="#bcd9e3" stroke-width="5"/>
+  </g>
+</svg>

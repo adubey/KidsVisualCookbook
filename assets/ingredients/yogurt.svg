@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="yogurt-title yogurt-description">
+  <title id="yogurt-title">Yogurt</title>
+  <desc id="yogurt-description">A short teal tub with a wide lid and a swirl of plain white yogurt.</desc>
+  <defs>
+    <linearGradient id="yogurt-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="yogurt-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+    <linearGradient id="yogurt-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="yogurt-shadow">
+      <ellipse cx="305" cy="432" rx="196" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="141.12" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M82 150 L124 383 Q129 437 280 433 Q422 433 438 386 L480 150Z" fill="url(#yogurt-teal)" stroke="#213344" stroke-width="8"/>
+    <path d="M112 272 Q268 339 455 265 L442 349 Q304 412 128 358Z" fill="#fffde4"/>
+    <path d="M62 104 Q146 27 494 94 L492 159 C488 234 63 238 63 160Z" fill="url(#yogurt-steel)" stroke="#213344" stroke-width="7"/>
+    <ellipse cx="277" cy="106" rx="215" ry="65" fill="url(#yogurt-cream)" stroke="#213344" stroke-width="8"/>
+    <ellipse cx="280" cy="103" rx="176" ry="43" fill="url(#yogurt-teal)" stroke="#213344" stroke-width="5"/>
+    <path d="M103 87 Q194 38 352 56" fill="none" stroke="#fffde4" stroke-width="11"/>
+    <ellipse cx="280" cy="309" rx="94" ry="90" fill="#3a88bc" stroke="#213344" stroke-width="6"/>
+    <path d="M207 325 Q205 307 235 297 Q224 281 262 273 Q300 267 288 237 Q320 251 316 284 Q345 284 337 307 Q378 348 310 364 Q212 376 207 325Z" fill="url(#yogurt-cream)" stroke="#213344" stroke-width="5"/>
+    <path d="M235 297 Q290 303 316 284 M239 336 Q312 338 337 307" fill="none" stroke="#6788aa" stroke-width="5"/>
+  </g>
+</svg>

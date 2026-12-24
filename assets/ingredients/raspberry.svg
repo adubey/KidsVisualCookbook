@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="raspberry-title raspberry-description">
+  <title id="raspberry-title">Raspberry</title>
+  <desc id="raspberry-description">One raspberry made of small rosy bumps under a leafy cap.</desc>
+  <defs>
+    <linearGradient id="raspberry-green" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#dbf071"/><stop offset=".52" stop-color="#80c43b"/><stop offset="1" stop-color="#218053"/>
+    </linearGradient>
+    <linearGradient id="raspberry-pink" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb6ce"/><stop offset=".52" stop-color="#fc5685"/><stop offset="1" stop-color="#ad1858"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="raspberry-shadow">
+      <ellipse cx="305" cy="432" rx="134" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="96.48" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(268 92) scale(0.98)">
+      <path d="M0 0 Q-94 6 -110 -69 Q-20 -80 0 0 Q20 -91 114 -76 Q91 -4 0 0Z" fill="url(#raspberry-green)" stroke="#213344" stroke-width="7"/>
+      <path d="M-76 -50 Q-29 -33 0 0 Q37 -46 81 -57" fill="none" stroke="#266447" stroke-width="5"/>
+    </g>
+    <g transform="translate(137 162)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(217 133)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(307 131)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(390 161)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(159 245)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(368 242)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(264 198)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(203 317)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(331 318)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(269 374)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(270 286)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(198 214)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+    <g transform="translate(335 211)">
+      <ellipse cx="0" cy="0" rx="52" ry="56" fill="url(#raspberry-pink)" stroke="#213344" stroke-width="6"/>
+      <ellipse cx="-16" cy="-22" rx="12" ry="8" fill="#ffe4ca"/>
+    </g>
+  </g>
+</svg>

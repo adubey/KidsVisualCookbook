@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="fine-salt-title fine-salt-description">
+  <title id="fine-salt-title">Fine salt</title>
+  <desc id="fine-salt-description">A glass shaker of fine white salt with a perforated metal lid.</desc>
+  <defs>
+    <linearGradient id="fine-salt-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="fine-salt-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="fine-salt-shadow">
+      <ellipse cx="305" cy="432" rx="143" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="279" cy="429" rx="102.96" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M193 149 L135 364 Q115 439 277 429 Q437 435 412 355 L348 148Z" fill="url(#fine-salt-steel)" stroke="#213344" stroke-width="8"/>
+    <path d="M186 237 Q253 192 360 236 L396 366 Q397 414 266 411 Q143 410 153 367Z" fill="url(#fine-salt-cream)" stroke="#213344" stroke-width="4"/>
+    <path d="M176 143 Q151 22 268 26 Q378 28 372 144 Q370 196 176 165Z" fill="url(#fine-salt-steel)" stroke="#213344" stroke-width="7"/>
+    <path d="M183 142 Q259 170 366 139" fill="none" stroke="#213344" stroke-width="5"/>
+    <ellipse cx="223" cy="86" rx="13" ry="8" fill="#213344"/>
+    <ellipse cx="266" cy="64" rx="13" ry="8" fill="#213344"/>
+    <ellipse cx="312" cy="87" rx="13" ry="8" fill="#213344"/>
+    <ellipse cx="268" cy="104" rx="13" ry="8" fill="#213344"/>
+    <path d="M220 200 L183 349" fill="none" stroke="#fffde4" stroke-width="13"/>
+    <ellipse cx="222" cy="328" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="266" cy="251" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="302" cy="280" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="344" cy="338" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="322" cy="361" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="255" cy="362" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="294" cy="333" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="247" cy="287" rx="4" ry="4" fill="#9aabcd"/>
+    <ellipse cx="283" cy="306" rx="4" ry="4" fill="#9aabcd"/>
+  </g>
+</svg>

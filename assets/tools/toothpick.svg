@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="toothpick-title toothpick-description">
+  <title id="toothpick-title">Toothpick</title>
+  <desc id="toothpick-description">A single slim wooden pick with two tapered points for checking the loaf.</desc>
+  <defs>
+    <linearGradient id="toothpick-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="toothpick-shadow">
+      <ellipse cx="258" cy="425" rx="187" ry="18" fill="#234759" opacity=".13"/>
+      <ellipse cx="232" cy="422" rx="134.64" ry="11.34" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(280 234) rotate(55) scale(0.99) translate(0 -265)">
+      <path d="M0 -23 L16 69 L14 451 L0 553 L-14 451 L-16 69Z" fill="url(#toothpick-wood)" stroke="#213344" stroke-width="7"/>
+      <path d="M-6 89 L-6 406" fill="none" stroke="#fffde4" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="cutting-board-title cutting-board-description">
+  <title id="cutting-board-title">Cutting board</title>
+  <desc id="cutting-board-description">A wooden cutting board with a juice groove and a short handle.</desc>
+  <defs>
+    <linearGradient id="cutting-board-wood" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffe7a6"/><stop offset=".52" stop-color="#e5a462"/><stop offset="1" stop-color="#ae622c"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="cutting-board-shadow">
+      <ellipse cx="290" cy="402" rx="224" ry="24" fill="#234759" opacity=".13"/>
+      <ellipse cx="264" cy="399" rx="161.28" ry="15.12" fill="#234759" opacity=".15"/>
+    </g>
+    <path d="M28 188 Q29 158 71 152 L325 110 L437 43 Q460 27 484 47 L513 75 Q532 97 497 113 L419 157 L517 243 V274 Q520 294 481 305 L218 405 Q195 415 169 395 L35 243 Q23 232 28 188Z" fill="url(#cutting-board-wood)" stroke="#213344" stroke-width="8"/>
+    <path d="M28 193 Q26 168 64 157 L326 100 L438 39 Q459 25 483 41 L515 67 Q534 82 495 104 L407 152 L515 234 Q531 256 489 272 L218 372 Q193 383 165 357Z" fill="#ffcf83" stroke="#213344" stroke-width="7"/>
+    <path d="M75 192 L327 135 L464 244 L199 337Z" fill="none" stroke="#bd7540" stroke-width="6"/>
+    <ellipse cx="458" cy="72" rx="22" ry="13" fill="#87522e" stroke="#213344" stroke-width="5"/>
+    <path d="M144 216 L294 177 M219 224 L373 180 M239 280 L398 230 M193 299 L216 292" fill="none" stroke="#d69852" stroke-width="6"/>
+    <path d="M84 169 L269 126" fill="none" stroke="#fffde4" stroke-width="11"/>
+  </g>
+</svg>

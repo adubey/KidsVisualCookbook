@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="hand-mixer-title hand-mixer-description">
+  <title id="hand-mixer-title">Hand mixer</title>
+  <desc id="hand-mixer-description">An electric hand mixer with two wire beaters and a teal handle.</desc>
+  <defs>
+    <linearGradient id="hand-mixer-cream" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#fffef5"/><stop offset=".52" stop-color="#fff6d8"/><stop offset="1" stop-color="#c2d3e2"/>
+    </linearGradient>
+    <linearGradient id="hand-mixer-red" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#ffb48f"/><stop offset=".52" stop-color="#ff5451"/><stop offset="1" stop-color="#b02549"/>
+    </linearGradient>
+    <linearGradient id="hand-mixer-teal" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#9cf8d9"/><stop offset=".52" stop-color="#23c6bc"/><stop offset="1" stop-color="#117c89"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="hand-mixer-shadow">
+      <ellipse cx="241" cy="444" rx="155" ry="16" fill="#234759" opacity=".13"/>
+      <ellipse cx="215" cy="441" rx="111.6" ry="10.08" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(146 192)">
+      <path d="M0 0 V122" fill="none" stroke="#213344" stroke-width="22"/>
+      <path d="M0 0 V122" fill="none" stroke="#b2c9df" stroke-width="10"/>
+      <path d="M0 0 V122" fill="none" stroke="#f5ffe5" stroke-width="2.8"/>
+      <path d="M-5 108 Q-54 122 -43 213 Q-40 239 0 239 Q41 239 43 211 Q50 131 5 108 M0 111 V237" fill="none" stroke="#213344" stroke-width="19"/>
+      <path d="M-5 108 Q-54 122 -43 213 Q-40 239 0 239 Q41 239 43 211 Q50 131 5 108 M0 111 V237" fill="none" stroke="#b2c9df" stroke-width="7"/>
+      <path d="M-5 108 Q-54 122 -43 213 Q-40 239 0 239 Q41 239 43 211 Q50 131 5 108 M0 111 V237" fill="none" stroke="#f5ffe5" stroke-width="1.96"/>
+    </g>
+    <g transform="translate(261 192)">
+      <path d="M0 0 V122" fill="none" stroke="#213344" stroke-width="22"/>
+      <path d="M0 0 V122" fill="none" stroke="#b2c9df" stroke-width="10"/>
+      <path d="M0 0 V122" fill="none" stroke="#f5ffe5" stroke-width="2.8"/>
+      <path d="M-5 108 Q-54 122 -43 213 Q-40 239 0 239 Q41 239 43 211 Q50 131 5 108 M0 111 V237" fill="none" stroke="#213344" stroke-width="19"/>
+      <path d="M-5 108 Q-54 122 -43 213 Q-40 239 0 239 Q41 239 43 211 Q50 131 5 108 M0 111 V237" fill="none" stroke="#b2c9df" stroke-width="7"/>
+      <path d="M-5 108 Q-54 122 -43 213 Q-40 239 0 239 Q41 239 43 211 Q50 131 5 108 M0 111 V237" fill="none" stroke="#f5ffe5" stroke-width="1.96"/>
+    </g>
+    <path d="M129 156 Q114 27 251 22 L381 24 Q492 26 493 168 L413 164 Q428 67 340 73 L248 72 Q183 70 199 151Z" fill="url(#hand-mixer-teal)" stroke="#213344" stroke-width="8"/>
+    <rect x="209" y="12" width="82" height="33" rx="13" fill="url(#hand-mixer-red)" stroke="#213344" stroke-width="7"/>
+    <path d="M74 187 Q83 108 170 113 L419 119 Q517 123 496 217 Q493 245 454 253 L97 245 Q64 241 74 187Z" fill="url(#hand-mixer-teal)" stroke="#213344" stroke-width="8"/>
+    <path d="M75 201 Q234 229 495 202 L489 227 Q485 252 431 253 L101 245 Q68 242 75 201Z" fill="url(#hand-mixer-cream)" stroke="#213344" stroke-width="6"/>
+    <path d="M106 166 Q113 135 184 135 M314 43 H382" fill="none" stroke="#fffde4" stroke-width="11"/>
+    <path d="M369 147 L356 184 M401 148 L388 184 M433 149 L420 183" fill="none" stroke="#213344" stroke-width="10"/>
+  </g>
+</svg>

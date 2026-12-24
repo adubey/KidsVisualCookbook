@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="peeler-title peeler-description">
+  <title id="peeler-title">Peeler</title>
+  <desc id="peeler-description">A green Y-shaped vegetable peeler with a horizontal metal blade.</desc>
+  <defs>
+    <linearGradient id="peeler-green" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#dbf071"/><stop offset=".52" stop-color="#80c43b"/><stop offset="1" stop-color="#218053"/>
+    </linearGradient>
+    <linearGradient id="peeler-steel" x1="14%" y1="4%" x2="80%" y2="97%">
+      <stop stop-color="#f7ffff"/><stop offset=".52" stop-color="#bcd7e5"/><stop offset="1" stop-color="#66829f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="peeler-shadow">
+      <ellipse cx="258" cy="425" rx="187" ry="18" fill="#234759" opacity=".13"/>
+      <ellipse cx="232" cy="422" rx="134.64" ry="11.34" fill="#234759" opacity=".15"/>
+    </g>
+    <g transform="translate(280 234) rotate(44) scale(0.99) translate(0 -265)">
+      <path d="M-17 217 Q-12 297 -93 330 Q-128 339 -122 376 L-118 457 Q-105 479 -85 458 L-88 380 Q-25 364 0 316 Q43 371 88 380 L85 458 Q107 479 118 457 L122 366 Q122 342 94 330 Q17 300 17 217Z" fill="url(#peeler-green)" stroke="#213344" stroke-width="8"/>
+      <rect x="-99" y="389" width="198" height="61" rx="12" fill="url(#peeler-steel)" stroke="#213344" stroke-width="7"/>
+      <rect x="-78" y="409" width="156" height="17" rx="6" fill="#496276" stroke="#213344" stroke-width="4"/>
+      <rect x="-37" y="18" width="74" height="251" rx="34" fill="url(#peeler-green)" stroke="#213344" stroke-width="8"/>
+      <ellipse cx="0" cy="53" rx="11" ry="11" fill="#fffde4" stroke="#213344" stroke-width="5"/>
+      <path d="M-22 78 v151" fill="none" stroke="#fffde4" stroke-width="11"/>
+      <path d="M-32 231 q32 10 64 0" fill="none" stroke="#213344" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
